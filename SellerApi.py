@@ -1,4 +1,4 @@
-from flask import Flask, request, jsonify
+from flask import Flask, jsonify
 
 app = Flask(__name__)
 
@@ -8,9 +8,13 @@ orders = [
     {'customerName': 'Minh', 'order': 'Socks'},
 ]
 
-@app.get('/', methods=['GET', 'POST'])
+@app.route('/', methods=['GET', 'POST'])
 def orders():
-    return jsonify(orders)
+    return jsonify( [
+    {'customerName': 'Anthony', 'order': 'T-Shirt'},
+    {'customerName': 'Ahmed', 'order': 'Shoes'},
+    {'customerName': 'Minh', 'order': 'Socks'},
+])
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=105)
