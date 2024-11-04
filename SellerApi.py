@@ -16,5 +16,13 @@ def orders():
     {'customerName': 'Minh', 'order': 'Socks'},
 ])
 
+@app.errorhandler(404)
+def not_found(error):
+    return jsonify({"error" : "not Found"}),404
+
+@app.errorhandler(400)
+def not_found(error):
+    return jsonify({"error" : "bad request"}),400
+
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=105)
