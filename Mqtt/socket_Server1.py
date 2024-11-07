@@ -14,12 +14,35 @@ def server_program():
     server_socket.listen(2)  # Allow connections from both buyer and carrier
     print("Server is listening for clients...")
 
+    order = {
+        "client_id": "001",
+        "order_id": "001",
+        "product": "phone",
+        "quantity": 1,
+        # "UPCid": "123456789",
+        # "state": "Processing",
+        # "location": "Warehouse A",
+        "date_time": datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    }
+    print(f"order: {order}")
+    sendCarrier = {
+        "UPCid":"123456789",
+        "state": "Processing",
+        "country": "Canada",
+        "province": "Quebec",
+        "city": "Montreal",
+        "street": "Dawson Lane",
+        "postal":"R1P2B8",
+        "address": "1234"
+    }
+    
+
     while True:
         client, address = server_socket.accept()
-        client_thread = Thread(target=handle_client, args=(client, address), daemon=True)
+        client_thread = Thread(target=handle_carrier_client, args=(client, address,sendCarrier), daemon=True)
         client_thread.start()
 
-def handle_client(client, address):
+def handle_carrier_client(client, address,carrierInfo):
     try:
         client.send("Connected to server".encode())
         jwt_token = client.recv(1024).decode("utf-8")
@@ -27,60 +50,34 @@ def handle_client(client, address):
             client.send("Invalid JWT".encode())
             client.close()
             return
-        client.send("JWT validated. Specify your role (buyer/carrier).".encode())
+        
 
-        # Get role from client (buyer or carrier)
-        role = client.recv(1024).decode("utf-8")
-        if role not in clients:
-            client.send(f"Unknown role '{role}'. Disconnecting.".encode())
-            client.close()
-            return
-        clients[role] = client  # Register client by role
-        client.send(f"Registered as {role}.".encode())
+        clients["carrier"] = client
+        client.send("JWT validated. Registered as carrier.".encode())
+        print("Carrier client connected and authenticated.")
 
-        # Buyer sends an order
-        if role == "buyer":
-            handle_buyer(client)
+        # Forward initial order details to carrier
+        client.send(f"shipping details: {carrierInfo}".encode("utf-8"))
 
-        # Carrier sends status updates
-        elif role == "carrier":
-            handle_carrier(client)
+        # Handle carrier updates
+        while True:
+            update_data = client.recv(1024).decode("utf-8")
+            if not update_data:
+                print("Carrier disconnected.")
+                break
+
+            print(f"Update received from carrier: {update_data}")
+
+            # Update order status in the server
+            updated_order = f"Updated Order Status: {update_data}"
+            print(updated_order)  # Log the update in the server
+
+            # (Optional) Relay updates to any other internal components or logs
 
     finally:
         client.close()
         print(f"Closed connection from {address}")
-        if clients[role] == client:
-            clients[role] = None
-
-def handle_buyer(client):
-    # Step 1: Receive Order from Buyer
-    order_data = client.recv(1024).decode("utf-8")
-    print(f"Order received from buyer: {order_data}")
-
-    # Step 2: Send initial response to buyer
-    order_response = {
-        "UPCid": "123456789",
-        "state": "Processing",
-        "location": "Warehouse A",
-        "date_time": datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-    }
-    client.send(str(order_response).encode("utf-8"))
-
-    # Wait for carrier updates to forward to buyer
-    while clients["carrier"] is not None:
-        pass  # Wait until carrier sends updates
-
-def handle_carrier(client):
-    # Step 3: Receive updates from Carrier and forward to Buyer
-    while True:
-        update_data = client.recv(1024).decode("utf-8")
-        print(f"Update received from carrier: {update_data}")
-
-        # Forward update to buyer if connected
-        if clients["buyer"] is not None:
-            clients["buyer"].send(update_data.encode("utf-8"))
-        else:
-            print("No buyer connected to receive updates.")
+        clients["carrier"] = None  # Reset carrier client state
 
 if __name__ == '__main__':
     server_program()
