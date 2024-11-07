@@ -3,15 +3,14 @@ from threading import Thread
 from jwt_module import validate_jwt
 from datetime import datetime
 
-clients = {"buyer": None, "carrier": None}  # Keep track of connected clients
-
+clients = {"buyer": None, "carrier": None} 
 def server_program():
     host = socket.gethostname()
     port = 15789
 
     server_socket = socket.socket()
     server_socket.bind((host, port))
-    server_socket.listen(2)  # Allow connections from both buyer and carrier
+    server_socket.listen(2) 
     print("Server is listening for clients...")
 
     order = {
