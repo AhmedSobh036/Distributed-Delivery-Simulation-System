@@ -25,6 +25,10 @@ orders = {
     }
 }
 
+@app.route('/', methods=['GET'])
+def get_all_orders():
+    return jsonify(orders), 200
+
 # Endpoint to get order information based on location
 @app.route('/order/<upc>/<location>', methods=['GET'])
 def get_order(upc, location):

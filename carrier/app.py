@@ -14,6 +14,10 @@ shipments = {
     }
 }
 
+@app.route('/', methods=['GET'])
+def get_all_shipments():
+    return jsonify(shipments), 200
+
 # Endpoint to get shipment status
 @app.route('/shipment/<upc>', methods=['GET'])
 def get_shipment(upc):
