@@ -9,7 +9,6 @@ shipments = {
         "state": "in origin",
         "locations": {
             "country_destination": {"province": "QC", "city": "Montreal", "postal_code": "H3A 1B1"},
-            "door_man": {"door_number": "1007", "client_name": "Victor Ponce", "phone": "5141234560"}
         },
         "datetime": "2024-10-31-10:40:22"
     }
@@ -31,8 +30,6 @@ def get_shipment(upc):
     # Return only necessary information based on the current state
     if shipment["state"] == "in origin":
         response.update(shipment["locations"]["country_destination"])
-    elif shipment["state"] == "in destination":
-        response.update(shipment["locations"]["door_man"])
     
     return jsonify(response), 200
 
