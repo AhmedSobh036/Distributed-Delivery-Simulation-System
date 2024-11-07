@@ -71,7 +71,6 @@ def handle_carrier_client(client, address,carrierInfo):
             updated_order = f"Updated Order Status: {update_data}"
             print(updated_order)  # Log the update in the server
 
-            # (Optional) Relay updates to any other internal components or logs
 
     finally:
         client.close()
