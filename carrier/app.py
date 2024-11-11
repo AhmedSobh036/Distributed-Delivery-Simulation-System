@@ -37,5 +37,29 @@ def get_shipment(upc):
     
     return jsonify(response), 200
 
+# Endpoint to add a new shipment
+@app.route('/shipment', methods=['POST'])
+def add_shipment():
+    data = request.get_json()
+    upc = f"UPC_{len(shipments) + 1}"
+    shipments[upc] = {
+        "UPC_ID": upc,
+        "state": data.get("state", "in origin"),
+        "locations": data.get("locations", {}),
+        "datetime": data.get("datetime")
+    }
+    return jsonify({"message": "Shipment added successfully"}), 201
+
+# Endpoint to update the state of an existing shipment
+@app.route('/shipment/<upc>', methods=['PUT'])
+def update_shipment(upc):
+    shipment = shipments.get(upc)
+    if not shipment:
+        return jsonify({"error": "Shipment not found"}), 404
+    data = request.get_json()
+    shipment["state"] = data.get("state", shipment["state"])
+    shipment["datetime"] = data.get("datetime", shipment["datetime"])
+    return jsonify({"message": "Shipment updated successfully"}), 200
+
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5001)
