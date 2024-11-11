@@ -51,5 +51,31 @@ def get_order(upc, location):
 
     return jsonify(response), 200
 
+# Endpoint to add a new order
+@app.route('/order', methods=['POST'])
+def add_order():
+    data = request.get_json()
+    upc = f"UPC_{len(orders) + 1}"
+    orders[upc] = {
+        "UPC_ID": upc,
+        "client_info": {
+            "product_id": data.get("product_id"),
+            "name": data.get("name"),
+            "phone": data.get("phone"),
+            "destination": {
+                "country": data.get("country"),
+                "province": data.get("province"),
+                "city": data.get("city"),
+                "postal_code": data.get("postal_code"),
+                "latitude": data.get("latitude"),
+                "longitude": data.get("longitude"),
+                "door": data.get("door")
+            }
+        },
+        "locations": data.get("locations", []),
+        "datetime": data.get("datetime")
+    }
+    return jsonify({"message": "Order added successfully"}), 201
+
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
