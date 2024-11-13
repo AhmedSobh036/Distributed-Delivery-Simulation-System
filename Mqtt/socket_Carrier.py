@@ -32,6 +32,7 @@ def carrier_client_program():
     ]
 
     for update in status_updates:
+        client_socket.settimeout(5)
         client_socket.send(str(update).encode("utf-8"))
         print(f"Sent update to server: {update}")
 
