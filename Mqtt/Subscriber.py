@@ -14,7 +14,7 @@ import time
 #         client.subscribe("Test")
 #     else:
 #         print("could not connect, return code:", return_code)
-topic="DeliveryStatus"+upcid
+topic="DeliveryStatus"
 def on_connect(client, userdata, flags, return_code, properties):
     if return_code == 0:
         print("connected")

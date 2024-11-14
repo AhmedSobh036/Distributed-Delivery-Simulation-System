@@ -23,23 +23,23 @@ def giveTrueOrFalse():
     else:
         return False
 
-# def on_connect(client, userdata, flags, reason_code, properties):
-    # print("CONNACK received with code %s." % reason_code)
-    # if not reason_code.is_failure:
-    #     print("connected")
-    # else:
-    #     print("could not connect, return code:", reason_code)
-    #     client.disconnect()
-    
 def on_connect(client, userdata, flags, reason_code, properties):
     print("CONNACK received with code %s." % reason_code)
-    if reason_code == 0:
+    if not reason_code.is_failure:
         print("connected")
     else:
         print("could not connect, return code:", reason_code)
-        if reason_code!=0:
-            client.loop_stop()
-            sys.exit()
+        client.disconnect()
+    
+# def on_connect(client, userdata, flags, reason_code, properties):
+#     print("CONNACK received with code %s." % reason_code)
+#     if reason_code == 0:
+#         print("connected")
+#     else:
+#         print("could not connect, return code:", reason_code)
+#         if reason_code!=0:
+#             client.loop_stop()
+#             sys.exit()
                 
 client = mqtt.Client(client_id="Client1", callback_api_version=mqtt.CallbackAPIVersion.VERSION2, userdata=None)
 client.on_connect = on_connect
