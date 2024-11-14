@@ -1,51 +1,29 @@
 from flask import Flask, jsonify, request
+from datetime import datetime
 
 app = Flask(__name__)
 
-# Mock data representing orders
-orders = {
-    "UPC_1": {
-        "UPC_ID": "UPC_1",
-        "client_info": {
-            "product_id": "12345",
-            "name": "Victor Ponce",
-            "phone": "5141234560",
-            "destination": {
-                "country": "Canada",
-                "province": "QC",
-                "city": "Montreal",
-                "postal_code": "H3A 1B1",
-                "latitude": 45.5017,
-                "longitude": -73.5673,
-                "door": "1007"
-            }
-        },
-        "locations": ["seller_warehouse_bin", "truck_origin", "distribution_center", "buyer’s_home"],
-        "datetime": "2024-10-31-10:35:22"
-    }
-}
+orders = {}
 
 @app.route('/', methods=['GET'])
 def get_all_orders():
     return jsonify(orders), 200
 
-# Endpoint to get order information based on location
 @app.route('/order/<upc>/<location>', methods=['GET'])
 def get_order(upc, location):
     order = orders.get(upc)
     if not order:
         return jsonify({"error": "Order not found"}), 404
 
-    response = {"UPC_ID": upc, "datetime": order["datetime"]}
+    response = {"UPC_ID": upc, "datetime": order["date_time"]}
     
     if location == "country_destination":
-        response["country"] = order["client_info"]["destination"]["country"]
+        response["country"] = order["carrier_info"]["country"]
     elif location == "postal_code_destination":
-        response["postal_code"] = order["client_info"]["destination"]["postal_code"]
+        response["postal_code"] = order["carrier_info"]["postal"]
     elif location == "door_destination":
-        response["door_number"] = order["client_info"]["destination"]["door"]
+        response["door_number"] = order["carrier_info"]["address"]
         response["client_name"] = order["client_info"]["name"]
-        response["phone"] = order["client_info"]["phone"]
     else:
         return jsonify({"error": "Invalid location"}), 400
 
@@ -55,27 +33,26 @@ def get_order(upc, location):
 @app.route('/order', methods=['POST'])
 def add_order():
     data = request.get_json()
-    upc = f"UPC_{len(orders) + 1}"
-    orders[upc] = {
-        "UPC_ID": upc,
-        "client_info": {
-            "product_id": data.get("product_id"),
-            "name": data.get("name"),
-            "phone": data.get("phone"),
-            "destination": {
-                "country": data.get("country"),
-                "province": data.get("province"),
-                "city": data.get("city"),
-                "postal_code": data.get("postal_code"),
-                "latitude": data.get("latitude"),
-                "longitude": data.get("longitude"),
-                "door": data.get("door")
-            }
-        },
-        "locations": data.get("locations", []),
-        "datetime": data.get("datetime")
+    upc_id = f"UPC_{len(orders) + 1}"  
+    
+    orders[upc_id] = {
+        "UPC_ID": upc_id,
+        "client_id": data.get("client_id"),
+        "order_id": data.get("order_id"),
+        "product": data.get("product"),
+        "quantity": data.get("quantity"),
+        "date_time": data.get("date_time", datetime.now().strftime("%Y-%m-%d %H:%M:%S")),
+        "carrier_info": {
+            "UPCid": data.get("UPCid"),
+            "state": data.get("state", "Processing"),
+            "country": data.get("country", "Canada"),
+            "province": data.get("province", "Quebec"),
+            "city": data.get("city", "Montreal"),
+            "postal": data.get("postal"),
+            "address": data.get("address")
+        }
     }
-    return jsonify({"message": "Order added successfully"}), 201
+    return jsonify({"message": "Order added successfully", "UPC_ID": upc_id}), 201
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
