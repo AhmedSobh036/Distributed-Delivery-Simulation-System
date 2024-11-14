@@ -3,9 +3,31 @@ import time
 import random
 import json
 from datetime import datetime
+import requests
 
 broker_hostname = "localhost"
 port = 1883
+
+seller_api_url = "http://localhost:5000" 
+carrier_api_url = "http://localhost:5001"
+
+def add_new_order(order_data):
+    response = requests.post(f"{seller_api_url}/order", json=order_data)
+    if response.status_code == 201:
+        print(f"Order added successfully: {response.json()}")
+        return response.json().get("UPC_ID")
+    else:
+        print(f"Failed to add order: {response.json()}")
+        return None
+
+def update_shipment_status(upc_id, state, location_info=None):
+    payload = {"state": state, "location_info": location_info}
+    response = requests.put(f"{carrier_api_url}/shipment/{upc_id}",json=payload)
+    if response.status_code == 200:
+        print(f"Shipment {upc_id} updated: {response.json()}")
+    else:
+        print(f"Failed to update shipment: {response.json()}")
+
 topic_order1 = "store/order1"
 topic_qr1 = "store/qr1"
 topic_status1 = "store/status1"
