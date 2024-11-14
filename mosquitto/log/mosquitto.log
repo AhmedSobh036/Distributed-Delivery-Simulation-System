@@ -1,0 +1,61 @@
+1731551687: mosquitto version 2.0.20 starting
+1731551687: Config loaded from /mosquitto/config/mosquitto.conf.
+1731551687: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1731551687: Error opening password file "/mosquitto/config/passwd".
+1731552392: mosquitto version 2.0.20 starting
+1731552392: Config loaded from /mosquitto/config/mosquitto.conf.
+1731552392: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1731552392: Error opening password file "/mosquitto/config/passwd".
+1731553228: mosquitto version 2.0.20 starting
+1731553228: Config loaded from /mosquitto/config/mosquitto.conf.
+1731553228: Opening ipv4 listen socket on port 1883.
+1731553228: Opening ipv6 listen socket on port 1883.
+1731553228: mosquitto version 2.0.20 running
+1731553646: New connection from 172.18.0.1:33656 on port 1883.
+1731553646: Client PublisherClient disconnected, not authorised.
+1731553685: New connection from 172.18.0.1:50208 on port 1883.
+1731553685: Client CarrierClient disconnected, not authorised.
+1731553719: New connection from 172.18.0.1:43828 on port 1883.
+1731553719: Client SubscriberClient disconnected, not authorised.
+1731553728: New connection from 172.18.0.1:43830 on port 1883.
+1731553728: Client PublisherClient disconnected, not authorised.
+1731553738: New connection from 172.18.0.1:57128 on port 1883.
+1731553738: Client PublisherClient disconnected, not authorised.
+1731553740: New connection from 172.18.0.1:44830 on port 1883.
+1731553740: Client SubscriberClient disconnected, not authorised.
+1731553788: New connection from 172.18.0.1:59614 on port 1883.
+1731553788: Client PublisherClient disconnected, not authorised.
+1731553796: New connection from 172.18.0.1:52682 on port 1883.
+1731553796: Client CarrierClient disconnected, not authorised.
+1731553886: New connection from 172.18.0.1:60306 on port 1883.
+1731553886: Client PublisherClient disconnected, not authorised.
+1731553899: New connection from 172.18.0.1:32998 on port 1883.
+1731553899: Client CarrierClient disconnected, not authorised.
+1731553984: New connection from 172.18.0.1:32796 on port 1883.
+1731553984: New client connected from 172.18.0.1:32796 as PublisherClient (p2, c1, k60, u'ahmed').
+1731553992: New connection from 172.18.0.1:49358 on port 1883.
+1731553992: Client CarrierClient disconnected, not authorised.
+1731554025: New connection from 172.18.0.1:56082 on port 1883.
+1731554025: New client connected from 172.18.0.1:56082 as CarrierClient (p2, c1, k60, u'ahmed').
+1731554490: Client PublisherClient closed its connection.
+1731554494: New connection from 172.18.0.1:59328 on port 1883.
+1731554494: Client PublisherClient disconnected, not authorised.
+1731554521: New connection from 172.18.0.1:60648 on port 1883.
+1731554521: New client connected from 172.18.0.1:60648 as PublisherClient (p2, c1, k60, u'ahmed').
+1731554527: Client CarrierClient closed its connection.
+1731554529: New connection from 172.18.0.1:45354 on port 1883.
+1731554529: New client connected from 172.18.0.1:45354 as CarrierClient (p2, c1, k60, u'ahmed').
+1731554529: Client PublisherClient closed its connection.
+1731554600: New connection from 172.18.0.1:38082 on port 1883.
+1731554600: New client connected from 172.18.0.1:38082 as PublisherClient (p2, c1, k60, u'ahmed').
+1731554716: New connection from 172.18.0.1:44896 on port 1883.
+1731554716: Client SubscriberClient disconnected, not authorised.
+1731554739: New connection from 172.18.0.1:57326 on port 1883.
+1731554739: New client connected from 172.18.0.1:57326 as SubscriberClient (p2, c1, k60, u'ahmed').
+1731554755: Client PublisherClient closed its connection.
+1731554757: New connection from 172.18.0.1:54046 on port 1883.
+1731554757: New client connected from 172.18.0.1:54046 as PublisherClient (p2, c1, k60, u'ahmed').
+1731554776: Client PublisherClient closed its connection.
+1731554778: New connection from 172.18.0.1:50998 on port 1883.
+1731554778: New client connected from 172.18.0.1:50998 as PublisherClient (p2, c1, k60, u'ahmed').
+1731555029: Saving in-memory database to /mosquitto/data//mosquitto.db.

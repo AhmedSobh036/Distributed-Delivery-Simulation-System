@@ -35,7 +35,7 @@ def on_message(client, userdata, message):
 client = mqtt.Client(client_id="SubscriberClient", callback_api_version=mqtt.CallbackAPIVersion.VERSION2)
 client.on_connect = on_connect
 client.on_message = on_message
-client.username_pw_set(username="user_name", password="password1")
+client.username_pw_set(username="ahmed", password="1221")
 client.connect(broker_hostname, port, 60)
 client.loop_start()
 

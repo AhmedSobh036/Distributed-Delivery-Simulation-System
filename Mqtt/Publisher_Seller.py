@@ -10,11 +10,9 @@ topic_order = "store/order"
 topic_qr = "store/qr"
 topic_status = "store/status"
 
-# For simplicity, a random boolean to simulate different states
 def giveTrueOrFalse():
     return random.choice([True, False])
 
-# Connect function
 def on_connect(client, userdata, flags, reason_code, properties):
     print("CONNACK received with code %s." % reason_code)
     if reason_code == 0:
@@ -25,7 +23,7 @@ def on_connect(client, userdata, flags, reason_code, properties):
 
 client = mqtt.Client(client_id="PublisherClient", callback_api_version=mqtt.CallbackAPIVersion.VERSION2)
 client.on_connect = on_connect
-client.username_pw_set(username="user_name", password="password1")
+client.username_pw_set(username="ahmed", password="1221")
 client.connect(broker_hostname, port, 60)
 client.loop_start()
 
@@ -48,11 +46,9 @@ sendCarrier = {
     "address": "1234"
 }
 
-# Publish order to the store/order topic
 client.publish(topic=topic_order, payload=json.dumps(order))
 print("Order sent to carrier")
 
-# Simulate carrier generating QR code and sending it back
 qrcode_info = {
     "UPCid": sendCarrier["UPCid"],
     "country": sendCarrier["country"],
@@ -60,11 +56,11 @@ qrcode_info = {
     "city": sendCarrier["city"],
     "qrcode": "QR_CODE_IMAGE_DATA"  # Simulated QR code
 }
+time.sleep(5)
 
 client.publish(topic=topic_qr, payload=json.dumps(qrcode_info))
 print("QR code sent back to seller")
 
-# Simulate updating status
 status_update = {
     "order_id": order["order_id"],
     "status": "Processing",
@@ -76,9 +72,12 @@ print("Order status updated")
 
 time.sleep(3)
 
-# Final order status update
 status_update["status"] = "Delivered"
 client.publish(topic=topic_status, payload=json.dumps(status_update))
 print("Order status updated to delivered")
 
-client.loop_stop()
+try:
+    while True:
+        pass
+finally:
+    client.loop_stop()
