@@ -1,5 +1,6 @@
 import paho.mqtt.client as mqtt
 import json
+from jwt_module import generate_jwt
 
 broker_hostname = "localhost"
 port = 1883
@@ -32,6 +33,7 @@ def on_message(client, userdata, message):
             "qrcode": "QR_CODE_IMAGE_DATA"  
         }
 
+        token=generate_jwt()
         client.publish(topic=qr_topic, payload=json.dumps(qrcode_info))
         print("QR code sent back to publisher")
 
