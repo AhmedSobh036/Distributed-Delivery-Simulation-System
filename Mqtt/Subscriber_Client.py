@@ -8,9 +8,9 @@ def on_connect(client, userdata, flags, reason_code, properties):
     print("CONNACK received with code %s." % reason_code)
     if reason_code == 0:
         print("connected")
-        client.subscribe("store/order")
-        client.subscribe("store/qr")
-        client.subscribe("store/status")
+        client.subscribe("store/order2")
+        client.subscribe("store/qr2")
+        client.subscribe("store/status2")
     else:
         print("could not connect, return code:", reason_code)
         client.disconnect()
@@ -20,15 +20,15 @@ def on_message(client, userdata, message):
     payload = json.loads(message.payload.decode('utf-8'))
     print(f"Message received on topic {topic}: {payload}")
     
-    if topic == "store/order":
+    if topic == "store/order2":
         print("New order received")
         print(payload)  # Handle the order message here
 
-    elif topic == "store/qr":
+    elif topic == "store/qr2":
         print("QR code received")
         print(payload)  # Handle the QR code here
 
-    elif topic == "store/status":
+    elif topic == "store/status2":
         print("Order status update received")
         print(payload)  # Handle the status update here
 

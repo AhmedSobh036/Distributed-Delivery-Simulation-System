@@ -3,8 +3,8 @@ import json
 
 broker_hostname = "localhost"
 port = 1883
-topic_order = "store/order"
-topic_qr = "store/qr"
+topic_order = "store/order2"
+topic_qr = "store/qr2"
 
 def on_connect(client, userdata, flags, reason_code, properties):
     print("CONNACK received with code %s." % reason_code)

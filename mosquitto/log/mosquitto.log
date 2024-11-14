@@ -59,3 +59,19 @@
 1731554778: New connection from 172.18.0.1:50998 on port 1883.
 1731554778: New client connected from 172.18.0.1:50998 as PublisherClient (p2, c1, k60, u'ahmed').
 1731555029: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1731555877: Client CarrierClient closed its connection.
+1731555881: Client SubscriberClient closed its connection.
+1731555906: New connection from 172.18.0.1:51632 on port 1883.
+1731555906: New client connected from 172.18.0.1:51632 as SubscriberClient (p2, c1, k60, u'ahmed').
+1731555909: New connection from 172.18.0.1:43934 on port 1883.
+1731555909: New client connected from 172.18.0.1:43934 as CarrierClient (p2, c1, k60, u'ahmed').
+1731555913: Client PublisherClient closed its connection.
+1731555915: New connection from 172.18.0.1:43944 on port 1883.
+1731555915: New client connected from 172.18.0.1:43944 as PublisherClient (p2, c1, k60, u'ahmed').
+1731556000: Client CarrierClient has exceeded timeout, disconnecting.
+1731556016: New connection from 172.18.0.1:36466 on port 1883.
+1731556016: New client connected from 172.18.0.1:36466 as CarrierClient (p2, c1, k60, u'ahmed').
+1731556020: Client PublisherClient closed its connection.
+1731556022: New connection from 172.18.0.1:48788 on port 1883.
+1731556022: New client connected from 172.18.0.1:48788 as PublisherClient (p2, c1, k60, u'ahmed').
+1731556830: Saving in-memory database to /mosquitto/data//mosquitto.db.
