@@ -3,14 +3,12 @@ from datetime import datetime
 
 app = Flask(__name__)
 
-# Mock database representing orders
 orders = {}
 
 @app.route('/', methods=['GET'])
 def get_all_orders():
     return jsonify(orders), 200
 
-# Endpoint to get order information based on location
 @app.route('/order/<upc>/<location>', methods=['GET'])
 def get_order(upc, location):
     order = orders.get(upc)
@@ -35,9 +33,8 @@ def get_order(upc, location):
 @app.route('/order', methods=['POST'])
 def add_order():
     data = request.get_json()
-    upc_id = f"UPC_{len(orders) + 1}"  # Generate a unique identifier for the order
+    upc_id = f"UPC_{len(orders) + 1}"  
     
-    # Store the order in the database with structure matching Publisher_Seller.py
     orders[upc_id] = {
         "UPC_ID": upc_id,
         "client_id": data.get("client_id"),

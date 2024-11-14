@@ -1,92 +1,78 @@
 import requests
+from dash import Dash, html, dcc, Input, Output
+import dash_daq as daq
 import json
 
-def make_request():
-    url = "http://10.172.18.106:105"
-    response = requests.get(url)
-    response_json = response.json()
-    print(response_json)
-    return response_json
+def fetch_data():
+    seller_url = "http://localhost:5000"  
+    carrier_url = "http://localhost:5001"
 
-live_data=make_request()
+    try:
+        seller_response = requests.get(seller_url)
+        seller_data = seller_response.json()
+    except requests.exceptions.RequestException as e:
+        print(f"Error fetching data from Seller API: {e}")
+        seller_data = {}
 
-'''
-Dashboard
-Example from 
-https://dash.plotly.com/dash-daq
-https://dash.plotly.com/dash-core-components/interval
-'''
-from dash import Dash, html, dcc, Input, Output, callback
-import dash_daq as daq
+    try:
+        carrier_response = requests.get(carrier_url)
+        carrier_data = carrier_response.json()
+    except requests.exceptions.RequestException as e:
+        print(f"Error fetching data from Carrier API: {e}")
+        carrier_data = {}
+
+    combined_data = []
+    for upc, order in seller_data.items():
+        shipment = carrier_data.get(upc, {})
+        combined_data.append({
+            "client_name": order["client_id"],
+            "order_id": order["order_id"],
+            "product": order["product"],
+            "quantity": order["quantity"],
+            "state": shipment.get("state", "Unknown"),
+            "location": f"{shipment.get('city', '')}, {shipment.get('province', '')}",
+            "datetime": shipment.get("datetime", ""),
+        })
+
+    return combined_data
 
 app = Dash(__name__)
 
 app.layout = html.Div([
-    html.P( 'Client Name: ' + live_data[0]["customerName"],
-            id='name-1',
-            style={
-            'display': 'inline-block',
-            'margin-left': '5px'
-            }
+    html.H1("Order and Shipment Dashboard"),
+
+    html.Div(id='order-container'),
+
+    dcc.Interval(
+        id='interval-component',
+        interval= 1000, 
+        n_intervals=0
     ),
-    html.P( 'Order: ' + live_data[0]["order"],
-            id='order-1',
-            style={
-            'display': 'inline-block',
-            'margin-left': '5px'
-            }
-    ),
-    html.P( 'Client Name: ' + live_data[1]["customerName"],
-            id='name-2',
-            style={
-            'display': 'inline-block',
-            'margin-left': '5px'
-            }
-    ),
-    html.P( 'Order: ' + live_data[1]["order"],
-            id='order-2',
-            style={
-            'display': 'inline-block',
-            'margin-left': '5px'
-            }
-    ),
-    html.P( 'Client Name: ' + live_data[2]["customerName"],
-            id='name-3',
-            style={
-            'display': 'inline-block',
-            'margin-left': '5px'
-            }
-    ),
-    html.P( 'Order: ' + live_data[2]["order"],
-            id='order-3',
-            style={
-            'display': 'inline-block',
-            'margin-left': '5px'
-            }
-    )
-    
-    # dcc.Interval(
-    #     id='interval-component',
-    #     interval=5*1000, # in milliseconds
-    #     n_intervals=0
-    # ),
 ])
 
-# value=make_request()
-# @callback(
-#     Output('name-1', 'value'),
-#     Output('name-2', 'value'),
-#     Output('name-3', 'value'),
-#     Output('order-1', 'value'),
-#     Output('order-2', 'value'),
-#     Output('order-3', 'children'),
+@app.callback(
+    Output('order-container', 'children'),
+    Input('interval-component', 'n_intervals')
+)
+def update_dashboard(n_intervals):
+    live_data = fetch_data()
 
-#     Input('interval-component', 'n_intervals')
-# )
-# def update_thermometer(n_intervals): 
-#     value=make_request()
-#     return (value[0]["temperatureC"],value[1]["temperatureC"],value[2]["temperatureC"],value[3]["temperatureC"],value[4]["temperatureC"],'Date: ' + value[0]["date"],'Date: ' + value[1]["date"],'Date: ' + value[2]["date"],'Date: ' + value[3]["date"],'Date: ' + value[4]["date"],"Summary: " + value[0]["summary"],"Summary: " + value[1]["summary"],"Summary: " + value[2]["summary"],"Summary: " + value[3]["summary"],"Summary: " + value[4]["summary"])
+    order_elements = []
+    for i, data in enumerate(live_data):
+        order_elements.append(
+            html.Div([
+                html.P(f"Client Name: {data['client_name']}"),
+                html.P(f"Order ID: {data['order_id']}"),
+                html.P(f"Product: {data['product']}"),
+                html.P(f"Quantity: {data['quantity']}"),
+                html.P(f"Shipment Status: {data['state']}"),
+                html.P(f"Location: {data['location']}"),
+                html.P(f"Last Updated: {data['datetime']}"),
+                html.Hr() 
+            ], style={'margin': '10px', 'padding': '10px', 'border': '1px solid #ccc'})
+        )
 
+    return order_elements
 
 if __name__ == '__main__':
-    app.run(debug=True,host = '10.172.18.106', port=8050)
+    app.run(debug=True, host='0.0.0.0', port=8050)

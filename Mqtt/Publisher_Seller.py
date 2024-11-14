@@ -3,6 +3,7 @@ import time
 import json
 import requests
 from datetime import datetime
+import threading
 
 broker_hostname = "localhost"
 port = 1883
@@ -115,13 +116,12 @@ def update_shipment_status(upc_id, state, location_info=None):
     else:
         print(f"Failed to update shipment in Carrier API: {response.json()}")
 
-def publish_and_update(order, carrier, topic_order, topic_qr, topic_status):
+def process_order(order, carrier, topic_order, topic_qr, topic_status):
     upc_id = add_new_order(order)
     if not upc_id:
         print(f"Failed to add order {order['order_id']} to API; skipping.")
         return
     
-    # Add the shipment to Carrier API after adding the order to Seller API
     add_new_shipment(upc_id, carrier)
 
     client.publish(topic=topic_order, payload=json.dumps(order))
@@ -132,7 +132,7 @@ def publish_and_update(order, carrier, topic_order, topic_qr, topic_status):
         "country": carrier["country"],
         "province": carrier["province"],
         "city": carrier["city"],
-        "qrcode": "QR_CODE_IMAGE_DATA"  # Simulated QR code
+        "qrcode": "QR_CODE_IMAGE_DATA"  
     }
     client.publish(topic=topic_qr, payload=json.dumps(qrcode_info))
     print(f"QR code for {order['order_id']} sent to MQTT topic {topic_qr}")
@@ -163,17 +163,14 @@ def publish_and_update(order, carrier, topic_order, topic_qr, topic_status):
     client.publish(topic=topic_status, payload=json.dumps(delivered_status))
     print(f"Order {order['order_id']} status updated to 'delivered'")
 
+threads = []
 for i in range(len(orders)):
-    publish_and_update(
-        orders[i], 
-        carriers[i], 
-        topics[i]["order"], 
-        topics[i]["qr"], 
-        topics[i]["status"]
-    )
+    thread = threading.Thread(target=process_order, args=(orders[i], carriers[i], topics[i]["order"], topics[i]["qr"], topics[i]["status"]))
+    threads.append(thread)
+    thread.start()
+    time.sleep(5)  
 
-try:
-    while True:
-        pass
-finally:
-    client.loop_stop()
+for thread in threads:
+    thread.join()
+
+client.loop_stop()

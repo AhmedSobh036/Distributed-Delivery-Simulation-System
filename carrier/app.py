@@ -2,14 +2,12 @@ from flask import Flask, jsonify, request
 
 app = Flask(__name__)
 
-# Mock database representing shipments
 shipments = {}
 
 @app.route('/', methods=['GET'])
 def get_all_shipments():
     return jsonify(shipments), 200
 
-# Endpoint to get shipment status
 @app.route('/shipment/<upc>', methods=['GET'])
 def get_shipment(upc):
     shipment = shipments.get(upc)
@@ -22,7 +20,6 @@ def get_shipment(upc):
         "datetime": shipment["datetime"]
     }
 
-    # Return only necessary information based on the current state
     if shipment["state"] == "in origin":
         response.update({
             "country": shipment["carrier_info"]["country"],
@@ -34,13 +31,11 @@ def get_shipment(upc):
 
     return jsonify(response), 200
 
-# Endpoint to add a new shipment
 @app.route('/shipment', methods=['POST'])
 def add_shipment():
     data = request.get_json()
-    upc = f"UPC_{len(shipments) + 1}"  # Generate a unique identifier for the shipment
+    upc = f"UPC_{len(shipments) + 1}"  
 
-    # Store the shipment in the database with structure matching Publisher_Seller.py
     shipments[upc] = {
         "UPC_ID": upc,
         "state": data.get("state", "in origin"),
