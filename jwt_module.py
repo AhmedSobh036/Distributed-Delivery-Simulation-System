@@ -5,9 +5,9 @@ import time
 SECRET_KEY = "mysecret"
 
 # Function to generate a JWT token
-def generate_jwt(order_id):
+def generate_jwt():
     payload = {
-        'order_id': order_id,  # order identifier
+        'node_id': 'node_id',  # order identifier
         'exp': time.time() + 3600 # Token expires in 1hr
     }
     token = jwt.encode(payload, SECRET_KEY, algorithm="HS256")
@@ -17,7 +17,7 @@ def generate_jwt(order_id):
 def validate_jwt(token):
     try:
         decoded = jwt.decode(token, SECRET_KEY, algorithms=["HS256"])
-        print(decoded['order_id'])
+        print(decoded['node_id'])
         # Check token expiration
         if decoded['exp'] < time.time():
             print("Token expired.")

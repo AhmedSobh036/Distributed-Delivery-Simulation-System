@@ -83,7 +83,7 @@ carriers = [
 ]
 
 def add_new_order(order_data, token):
-    response = requests.post(f"{seller_api_url}/order", json=order_data)
+    response = requests.post(f"{seller_api_url}/order", json=order_data, token=token)
     if response.status_code == 201:
         print(f"Order added to Seller API: {response.json()}")
         return response.json().get("UPC_ID") 
