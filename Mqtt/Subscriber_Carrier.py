@@ -33,7 +33,6 @@ def on_message(client, userdata, message):
             "qrcode": "QR_CODE_IMAGE_DATA"  
         }
 
-        token=generate_jwt()
         client.publish(topic=qr_topic, payload=json.dumps(qrcode_info))
         print("QR code sent back to publisher")
 
@@ -44,7 +43,7 @@ client.username_pw_set(username="ahmed", password="1221")
 client.connect(broker_hostname, port, 60)
 client.loop_start()
 
-try:
+try:                                                                                                                        
     while True:
         pass
 finally:

@@ -5,9 +5,12 @@ import requests
 from datetime import datetime
 import threading
 
+from jwt_module import generate_jwt
+
 broker_hostname = "localhost"
 port = 1883
 
+#neede qr code reader to give back the specific url
 seller_api_url = "http://localhost:5000" 
 carrier_api_url = "http://localhost:5001"
 
@@ -79,7 +82,7 @@ carriers = [
     }
 ]
 
-def add_new_order(order_data):
+def add_new_order(order_data, token):
     response = requests.post(f"{seller_api_url}/order", json=order_data)
     if response.status_code == 201:
         print(f"Order added to Seller API: {response.json()}")
@@ -117,7 +120,10 @@ def update_shipment_status(upc_id, state, location_info=None):
         print(f"Failed to update shipment in Carrier API: {response.json()}")
 
 def process_order(order, carrier, topic_order, topic_qr, topic_status):
-    upc_id = add_new_order(order)
+    
+    token=generate_jwt()
+
+    upc_id = add_new_order(order, token)
     if not upc_id:
         print(f"Failed to add order {order['order_id']} to API; skipping.")
         return
@@ -127,6 +133,7 @@ def process_order(order, carrier, topic_order, topic_qr, topic_status):
     client.publish(topic=topic_order, payload=json.dumps(order))
     print(f"Order {order['order_id']} sent to MQTT topic {topic_order}")
 
+#not supposed to be hard coded
     qrcode_info = {
         "UPCid": carrier["UPCid"],
         "country": carrier["country"],
