@@ -1,0 +1,19 @@
+{
+    "mqtt": {
+        "broker_hostname": "localhost",
+        "port": 1883,
+        "order_topic": "store/order2",
+        "qr_topic": "store/qr2",
+        "username": "ahmed",
+        "password": "1221",
+        "seller_api_url": "http://localhost:5000",
+        "carrier_api_url": "http://localhost:5001"
+    },
+    "camera": {
+        "resolution": {
+            "width": 640,
+            "height": 480
+        },
+        "warmup_time": 2
+    }
+}

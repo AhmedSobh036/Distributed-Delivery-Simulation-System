@@ -2,11 +2,16 @@ import paho.mqtt.client as mqtt
 import json
 from QRGenerator import generate_qr_code
 
-broker_hostname = "localhost"
-port = 1883
+# Load configuration from config.json
+with open('config.json', 'r') as config_file:
+    config = json.load(config_file)
 
-order_topic = "store/order2"
-qr_topic = "store/qr2"
+broker_hostname = config['mqtt']['broker_hostname']
+port = config['mqtt']['port']
+order_topic = config['mqtt']['order_topic']
+qr_topic = config['mqtt']['qr_topic']
+username = config['mqtt']['username']
+password = config['mqtt']['password']
 
 def on_connect(client, userdata, flags, reason_code, properties=None):
     print("CONNACK received with code %s." % reason_code)
@@ -39,13 +44,13 @@ def on_message(client, userdata, message):
         print(f"QR code generated and saved as {filename}")
 
         # Send the QR code back to the publisher
-        client.publish(topic=topic_qr, payload=json.dumps(qrcode_info))
+        client.publish(topic=qr_topic, payload=json.dumps(qrcode_info))
         print("QR code sent back to publisher")
 
 client = mqtt.Client(client_id="CarrierClient")
 client.on_connect = on_connect
 client.on_message = on_message
-client.username_pw_set(username="ahmed", password="1221")
+client.username_pw_set(username=username, password=password)
 client.connect(broker_hostname, port, 60)
 client.loop_start()
 

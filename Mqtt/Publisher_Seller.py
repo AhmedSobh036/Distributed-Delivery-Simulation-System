@@ -5,20 +5,21 @@ import requests
 from datetime import datetime
 import threading
 
-broker_hostname = "localhost"
-port = 1883
+# Load configuration from config.json
+with open('config.json', 'r') as config_file:
+    config = json.load(config_file)
 
-seller_api_url = "http://localhost:5000" 
-carrier_api_url = "http://localhost:5001"
+broker_hostname = config['mqtt']['broker_hostname']
+port = config['mqtt']['port']
+topics = config['mqtt']['topics']
+username = config['mqtt']['username']
+password = config['mqtt']['password']
 
-topics = [
-    {"order": "store/order1", "qr": "store/qr1", "status": "store/status1"},
-    {"order": "store/order2", "qr": "store/qr2", "status": "store/status2"},
-    {"order": "store/order3", "qr": "store/qr3", "status": "store/status3"}
-]
+seller_api_url = config['api']['seller_api_url']
+carrier_api_url = config['api']['carrier_api_url']
 
 client = mqtt.Client(client_id="PublisherClient")
-client.username_pw_set(username="ahmed", password="1221")
+client.username_pw_set(username=username, password=password)
 client.connect(broker_hostname, port, 60)
 client.loop_start()
 
