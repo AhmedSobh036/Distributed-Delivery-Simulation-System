@@ -1,14 +1,15 @@
 import paho.mqtt.client as mqtt
 import json
 
-broker_hostname = "localhost"
-port = 1883
+# Load configuration from config.json
+with open('config.json', 'r') as config_file:
+    config = json.load(config_file)
 
-topics = [
-    "store/order1", "store/qr1", "store/status1",
-    "store/order2", "store/qr2", "store/status2",
-    "store/order3", "store/qr3", "store/status3"
-]
+broker_hostname = config['mqtt']['broker_hostname']
+port = config['mqtt']['port']
+topics = config['mqtt']['topics']
+username = config['mqtt']['username']
+password = config['mqtt']['password']
 
 def on_connect(client, userdata, flags, reason_code, properties=None):
     print("CONNACK received with code %s." % reason_code)
@@ -35,7 +36,7 @@ def on_message(client, userdata, message):
 client = mqtt.Client(client_id="SubscriberClient")
 client.on_connect = on_connect
 client.on_message = on_message
-client.username_pw_set(username="ahmed", password="1221")
+client.username_pw_set(username=username, password=password)
 client.connect(broker_hostname, port, 60)
 client.loop_start()
 
