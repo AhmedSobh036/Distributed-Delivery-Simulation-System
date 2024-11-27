@@ -7,7 +7,11 @@ with open('config.json', 'r') as config_file:
 
 broker_hostname = config['mqtt']['broker_hostname']
 port = config['mqtt']['port']
-topics = config['mqtt']['topics']
+topics = [
+    "store/order1", "store/qr1", "store/status1",
+    "store/order2", "store/qr2", "store/status2",
+    "store/order3", "store/qr3", "store/status3"
+]
 username = config['mqtt']['username']
 password = config['mqtt']['password']
 
