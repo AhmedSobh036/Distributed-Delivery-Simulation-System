@@ -22,6 +22,15 @@ topics = [
 
 client = mqtt.Client(client_id="PublisherClient")
 client.username_pw_set(username="ahmed", password="1221")
+
+def on_connect(client, userdata, flags, reason_code, properties):
+    print("CONNACK received with code %s." % reason_code)
+    if not reason_code.is_failure:
+        print("connected")
+    else:
+        print("could not connect, return code:", reason_code)
+        client.disconnect()
+
 client.connect(broker_hostname, port, 60)
 token=generate_jwt()
 client.loop_start()
