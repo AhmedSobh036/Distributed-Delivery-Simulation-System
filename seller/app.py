@@ -1,6 +1,6 @@
 from flask import Flask, jsonify, request
 from datetime import datetime
-
+from jwt_module import validate_jwt
 app = Flask(__name__)
 
 orders = {}
@@ -30,7 +30,7 @@ def get_order(upc, location):
     return jsonify(response), 200
 
 # Endpoint to add a new order
-@app.route('/order', methods=['POST'])
+@app.route('/order', methods=['POST'], token=token)
 def add_order():
     data = request.get_json()
     upc_id = f"UPC_{len(orders) + 1}"  

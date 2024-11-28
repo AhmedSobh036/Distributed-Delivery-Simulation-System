@@ -1,21 +1,37 @@
 import cv2
+from picamera2 import Picamera2
 from pyzbar.pyzbar import decode
+import time
 
 class QRReader:
     def __init__(self):
-        self.cap = cv2.VideoCapture(0)  # Use the first webcam available
+        # Initialize Picamera2
+        self.picam2 = Picamera2()
+        config = self.picam2.create_preview_configuration(main={"size": (640, 480)})
+        self.picam2.configure(config)
+        self.picam2.start()
+        time.sleep(2)  # Allow time for the camera to warm up
 
     def read_qr_code(self, frame):
         qr_codes = decode(frame)
         for qr_code in qr_codes:
             (x, y, w, h) = qr_code.rect
-            # Draw a rectangle around the QR code
-            cv2.rectangle(frame, (x, y), (x + w, y + h), (0, 255, 0), 2)
             qr_data = qr_code.data.decode("utf-8")
             qr_type = qr_code.type
-            # Display the QR code data and type
-            text = f"{qr_data}"
-            cv2.putText(frame, text, (x, y - 10), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 255, 0), 2)
-            print(f"{qr_data}")
+            print(f"Found QR code: {qr_data} of type: {qr_type}")
 
-    
+    def start_scanning(self):
+        while True:
+            frame = self.picam2.capture_array()  # Capture the image
+            self.read_qr_code(frame)             # Read and decode QR codes
+            
+            # Exit if 'q' is pressed
+            if cv2.waitKey(1) & 0xFF == ord('q'):
+                break
+
+        # Cleanup
+        self.picam2.stop()
+
+if __name__ == "__main__":
+    qr_reader = QRReader()
+    qr_reader.start_scanning()
