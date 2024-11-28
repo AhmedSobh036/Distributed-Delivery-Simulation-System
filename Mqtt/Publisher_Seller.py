@@ -5,7 +5,7 @@ import requests
 from datetime import datetime
 import threading
 
-from jwt_module import generate_jwt
+from ..jwt_module import generate_jwt
 
 broker_hostname = "localhost"
 port = 1883
@@ -23,6 +23,7 @@ topics = [
 client = mqtt.Client(client_id="PublisherClient")
 client.username_pw_set(username="ahmed", password="1221")
 client.connect(broker_hostname, port, 60)
+token=generate_jwt()
 client.loop_start()
 
 orders = [
@@ -83,7 +84,10 @@ carriers = [
 ]
 
 def add_new_order(order_data, token):
-    response = requests.post(f"{seller_api_url}/order", json=order_data, token=token)
+    headers = {
+        "Authorization": token
+    }
+    response = requests.post(f"{seller_api_url}/order", json=order_data, headers=headers)
     if response.status_code == 201:
         print(f"Order added to Seller API: {response.json()}")
         return response.json().get("UPC_ID") 
@@ -121,7 +125,7 @@ def update_shipment_status(upc_id, state, location_info=None):
 
 def process_order(order, carrier, topic_order, topic_qr, topic_status):
     
-    token=generate_jwt()
+    
 
     upc_id = add_new_order(order, token)
     if not upc_id:

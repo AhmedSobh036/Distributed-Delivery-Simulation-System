@@ -30,8 +30,13 @@ def get_order(upc, location):
     return jsonify(response), 200
 
 # Endpoint to add a new order
-@app.route('/order', methods=['POST'], token=token)
+@app.route('/order', methods=['POST'])
 def add_order():
+    token=request.headers.get("Authorization")
+    if not validate_jwt(token):
+        return jsonify({"error": "invalid token"}), 401
+        
+    
     data = request.get_json()
     upc_id = f"UPC_{len(orders) + 1}"  
     
@@ -53,6 +58,7 @@ def add_order():
         }
     }
     return jsonify({"message": "Order added successfully", "UPC_ID": upc_id}), 201
+    
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
