@@ -19,7 +19,7 @@ def get_shipment(upc):
     shipment = shipments.get(upc)
     if not shipment:
         return jsonify({"error": "Shipment not found"}), 404
-    data=request.json()
+    data=request.get_json()
     state= data.get("state")
     location_info= data.get("location_info")
     
@@ -75,9 +75,7 @@ def update_shipment(upc):
     shipment = shipments.get(upc)
     if not shipment:
         return jsonify({"error": "Shipment not found"}), 404
-    
-    payload = request.get("payload")
-    
+        
     data = request.get_json()
     shipment["state"] = data.get("state", shipment["state"])
     shipment["datetime"] = data.get("datetime", shipment["datetime"])

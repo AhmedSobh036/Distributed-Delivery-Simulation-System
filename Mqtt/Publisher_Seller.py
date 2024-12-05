@@ -30,7 +30,8 @@ def on_connect(client, userdata, flags, reason_code, properties):
     else:
         print("could not connect, return code:", reason_code)
         client.disconnect()
-
+        
+client.on_connect=on_connect
 client.connect(broker_hostname, port, 60)
 client.loop_start()
 
