@@ -14,7 +14,9 @@ def get_order(upc, location):
     order = orders.get(upc)
     if not order:
         return jsonify({"error": "Order not found"}), 404
-
+    token=request.headers.get("Authorization")
+    if not validate_jwt(token):
+        return jsonify({"error": "invalid token"}), 401
     response = {"UPC_ID": upc, "datetime": order["date_time"]}
     
     if location == "country_destination":

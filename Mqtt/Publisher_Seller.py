@@ -32,7 +32,6 @@ def on_connect(client, userdata, flags, reason_code, properties):
         client.disconnect()
 
 client.connect(broker_hostname, port, 60)
-token=generate_jwt()
 client.loop_start()
 
 orders = [
@@ -92,7 +91,7 @@ carriers = [
     }
 ]
 
-def add_new_order(order_data, token):
+def add_new_order(order_data,token):
     headers = {
         "Authorization": token
     }
@@ -104,7 +103,10 @@ def add_new_order(order_data, token):
         print(f"Failed to add order to Seller API: {response.json()}")
         return None
 
-def add_new_shipment(upc_id, carrier_data):
+def add_new_shipment(upc_id, carrier_data, token):
+    headers = {
+        "Authorization": token
+    }
     shipment_data = {
         "UPC_ID": upc_id,
         "state": carrier_data["state"],
@@ -118,30 +120,31 @@ def add_new_shipment(upc_id, carrier_data):
             "address": carrier_data["address"]
         }
     }
-    response = requests.post(f"{carrier_api_url}/shipment", json=shipment_data)
+    response = requests.post(f"{carrier_api_url}/shipment", json=shipment_data, headers=headers)
     if response.status_code == 201:
         print(f"Shipment added to Carrier API: {response.json()}")
     else:
         print(f"Failed to add shipment to Carrier API: {response.json()}")
 
-def update_shipment_status(upc_id, state, location_info=None):
+def update_shipment_status(upc_id, state, token, location_info=None):
+    headers = {
+        "Authorization": token
+    }
     payload = {"state": state, "location_info": location_info}
-    response = requests.put(f"{carrier_api_url}/shipment/{upc_id}", json=payload)
+    response = requests.put(f"{carrier_api_url}/shipment/{upc_id}", payload=payload, headers=headers)
     if response.status_code == 200:
         print(f"Shipment {upc_id} updated in Carrier API: {response.json()}")
     else:
         print(f"Failed to update shipment in Carrier API: {response.json()}")
 
 def process_order(order, carrier, topic_order, topic_qr, topic_status):
-    
-    
-
+    token =generate_jwt()
     upc_id = add_new_order(order, token)
     if not upc_id:
         print(f"Failed to add order {order['order_id']} to API; skipping.")
         return
     
-    add_new_shipment(upc_id, carrier)
+    add_new_shipment(upc_id, carrier,token)
 
     client.publish(topic=topic_order, payload=json.dumps(order))
     print(f"Order {order['order_id']} sent to MQTT topic {topic_order}")
@@ -166,19 +169,19 @@ def process_order(order, carrier, topic_order, topic_qr, topic_status):
     print(f"Order {order['order_id']} status published to MQTT as 'Processing'")
 
     time.sleep(3)
-    update_shipment_status(upc_id, "in carrier network")
+    update_shipment_status(upc_id, "in carrier network", token)
     carrier_status = {"order_id": upc_id, "status": "in carrier network", "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S")}
     client.publish(topic=topic_status, payload=json.dumps(carrier_status))
     print(f"Order {order['order_id']} status updated to 'in carrier network'")
 
     time.sleep(3)
-    update_shipment_status(upc_id, "in distribution", {"postal_code": carrier["postal"], "latitude": carrier["city"], "longitude": carrier["city"]})
+    update_shipment_status(upc_id, "in distribution", token, {"postal_code": carrier["postal"], "latitude": carrier["city"], "longitude": carrier["city"]})
     distribution_status = {"order_id": upc_id, "status": "in distribution", "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S")}
     client.publish(topic=topic_status, payload=json.dumps(distribution_status))
     print(f"Order {order['order_id']} status updated to 'in distribution'")
 
     time.sleep(3)
-    update_shipment_status(upc_id, "delivered", {"door_number": carrier["address"], "client_name": order["client_id"]})
+    update_shipment_status(upc_id, "delivered", token, {"door_number": carrier["address"], "client_name": order["client_id"]})
     delivered_status = {"order_id": upc_id, "status": "delivered", "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S")}
     client.publish(topic=topic_status, payload=json.dumps(delivered_status))
     print(f"Order {order['order_id']} status updated to 'delivered'")

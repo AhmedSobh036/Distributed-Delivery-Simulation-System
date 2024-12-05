@@ -11,10 +11,17 @@ def get_all_shipments():
 
 @app.route('/shipment/<upc>', methods=['GET'])
 def get_shipment(upc):
+    token=request.headers.get("Authorization")
+    
+    if not validate_jwt(token):
+        return jsonify({"error": "invalid token"}), 401
+    
     shipment = shipments.get(upc)
     if not shipment:
         return jsonify({"error": "Shipment not found"}), 404
 
+    payload= request.get("payload")
+    
     response = {
         "UPC_ID": upc,
         "state": shipment["state"],
@@ -34,6 +41,10 @@ def get_shipment(upc):
 
 @app.route('/shipment', methods=['POST'])
 def add_shipment():
+    token=request.headers.get("Authorization")
+    if not validate_jwt(token):
+        return jsonify({"error": "invalid token"}), 401
+    
     data = request.get_json()
     upc = f"UPC_{len(shipments) + 1}"  
 
@@ -55,9 +66,16 @@ def add_shipment():
 # Endpoint to update the state of an existing shipment
 @app.route('/shipment/<upc>', methods=['PUT'])
 def update_shipment(upc):
+    token=request.headers.get("Authorization")
+    
+    if not validate_jwt(token):
+        return jsonify({"error": "invalid token"}), 401
+    
     shipment = shipments.get(upc)
     if not shipment:
         return jsonify({"error": "Shipment not found"}), 404
+    
+    payload = request.get("payload")
     
     data = request.get_json()
     shipment["state"] = data.get("state", shipment["state"])
