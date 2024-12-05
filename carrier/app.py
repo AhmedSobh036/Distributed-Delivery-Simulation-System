@@ -1,5 +1,5 @@
 from flask import Flask, jsonify, request
-from ..jwt_module import validate_jwt
+from jwt_module import validate_jwt
 
 app = Flask(__name__)
 

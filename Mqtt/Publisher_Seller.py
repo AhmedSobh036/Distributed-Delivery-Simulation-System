@@ -5,7 +5,7 @@ import requests
 from datetime import datetime
 import threading
 
-from ..jwt_module import generate_jwt
+from jwt_module import generate_jwt
 
 broker_hostname = "localhost"
 port = 1883

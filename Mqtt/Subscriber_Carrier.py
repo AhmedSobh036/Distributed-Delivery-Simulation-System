@@ -1,7 +1,5 @@
 import paho.mqtt.client as mqtt
 import json
-from ..jwt_module import generate_jwt
-
 broker_hostname = "localhost"
 port = 1883
 
