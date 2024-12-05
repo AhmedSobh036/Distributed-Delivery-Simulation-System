@@ -131,7 +131,7 @@ def update_shipment_status(upc_id, state, token, location_info=None):
         "Authorization": token
     }
     payload = {"state": state, "location_info": location_info}
-    response = requests.put(f"{carrier_api_url}/shipment/{upc_id}", payload=payload, headers=headers)
+    response = requests.put(f"{carrier_api_url}/shipment/{upc_id}", json=payload, headers=headers)
     if response.status_code == 200:
         print(f"Shipment {upc_id} updated in Carrier API: {response.json()}")
     else:

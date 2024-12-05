@@ -19,8 +19,9 @@ def get_shipment(upc):
     shipment = shipments.get(upc)
     if not shipment:
         return jsonify({"error": "Shipment not found"}), 404
-
-    payload= request.get("payload")
+    data=request.json()
+    state= data.get("state")
+    location_info= data.get("location_info")
     
     response = {
         "UPC_ID": upc,
