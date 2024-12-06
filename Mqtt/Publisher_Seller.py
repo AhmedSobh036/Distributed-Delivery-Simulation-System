@@ -4,6 +4,7 @@ import json
 import requests
 from datetime import datetime
 import threading
+from security.security_utils import generate_key_pair, encrypt, serialize_public_key
 
 # Load configuration from config.json
 with open('config.json', 'r') as config_file:
@@ -26,6 +27,10 @@ client = mqtt.Client(client_id="PublisherClient")
 client.username_pw_set(username=username, password=password)
 client.connect(broker_hostname, port, 60)
 client.loop_start()
+
+# Generate RSA key pair
+private_key, public_key = generate_key_pair()
+public_key_bytes = serialize_public_key(public_key)
 
 orders = [
     {
@@ -121,7 +126,7 @@ def update_shipment_status(upc_id, state, location_info=None):
     else:
         print(f"Failed to update shipment in Carrier API: {response.json()}")
 
-def process_order(order, carrier, topic_order, topic_qr, topic_status):
+def process_order(order, carrier, order_topic, qr_topic, status_topic):
     upc_id = add_new_order(order)
     if not upc_id:
         print(f"Failed to add order {order['order_id']} to API; skipping.")
@@ -129,8 +134,9 @@ def process_order(order, carrier, topic_order, topic_qr, topic_status):
     
     add_new_shipment(upc_id, carrier)
 
-    client.publish(topic=topic_order, payload=json.dumps(order))
-    print(f"Order {order['order_id']} sent to MQTT topic {topic_order}")
+    encrypted_order = encrypt(json.dumps(order).encode(), public_key)
+    client.publish(topic=order_topic, payload=encrypted_order)
+    print(f"Order {order['order_id']} sent to MQTT topic {order_topic}")
 
     qrcode_info = {
         "UPCid": carrier["UPCid"],
@@ -139,33 +145,38 @@ def process_order(order, carrier, topic_order, topic_qr, topic_status):
         "city": carrier["city"],
         "qrcode": "QR_CODE_IMAGE_DATA"  
     }
-    client.publish(topic=topic_qr, payload=json.dumps(qrcode_info))
-    print(f"QR code for {order['order_id']} sent to MQTT topic {topic_qr}")
+    encrypted_qrcode_info = encrypt(json.dumps(qrcode_info).encode(), public_key)
+    client.publish(topic=qr_topic, payload=encrypted_qrcode_info)
+    print(f"QR code for {order['order_id']} sent to MQTT topic {qr_topic}")
 
     status_update = {
         "order_id": order["order_id"],
         "status": "Processing",
         "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
     }
-    client.publish(topic=topic_status, payload=json.dumps(status_update))
+    encrypted_status_update = encrypt(json.dumps(status_update).encode(), public_key)
+    client.publish(topic=status_topic, payload=encrypted_status_update)
     print(f"Order {order['order_id']} status published to MQTT as 'Processing'")
 
     time.sleep(3)
     update_shipment_status(upc_id, "in carrier network")
     carrier_status = {"order_id": upc_id, "status": "in carrier network", "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S")}
-    client.publish(topic=topic_status, payload=json.dumps(carrier_status))
+    encrypted_carrier_status = encrypt(json.dumps(carrier_status).encode(), public_key)
+    client.publish(topic=status_topic, payload=encrypted_carrier_status)
     print(f"Order {order['order_id']} status updated to 'in carrier network'")
 
     time.sleep(3)
     update_shipment_status(upc_id, "in distribution", {"postal_code": carrier["postal"], "latitude": carrier["city"], "longitude": carrier["city"]})
     distribution_status = {"order_id": upc_id, "status": "in distribution", "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S")}
-    client.publish(topic=topic_status, payload=json.dumps(distribution_status))
+    encrypted_distribution_status = encrypt(json.dumps(distribution_status).encode(), public_key)
+    client.publish(topic=status_topic, payload=encrypted_distribution_status)
     print(f"Order {order['order_id']} status updated to 'in distribution'")
 
     time.sleep(3)
     update_shipment_status(upc_id, "delivered", {"door_number": carrier["address"], "client_name": order["client_id"]})
     delivered_status = {"order_id": upc_id, "status": "delivered", "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S")}
-    client.publish(topic=topic_status, payload=json.dumps(delivered_status))
+    encrypted_delivered_status = encrypt(json.dumps(delivered_status).encode(), public_key)
+    client.publish(topic=status_topic, payload=encrypted_delivered_status)
     print(f"Order {order['order_id']} status updated to 'delivered'")
 
 threads = []
