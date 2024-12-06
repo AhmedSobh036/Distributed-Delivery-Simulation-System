@@ -1,8 +1,9 @@
 import paho.mqtt.client as mqtt
 import json
+from security.security_utils import decrypt, generate_key_pair
 
 # Load configuration from config.json
-with open('config.json', 'r') as config_file:
+with open('Mqtt/config.json', 'r') as config_file:
     config = json.load(config_file)
 
 broker_hostname = config['mqtt']['broker_hostname']
@@ -14,6 +15,9 @@ topics = [
 ]
 username = config['mqtt']['username']
 password = config['mqtt']['password']
+
+# Generate key pair for client
+client_private_key, client_public_key = generate_key_pair()
 
 def on_connect(client, userdata, flags, reason_code, properties=None):
     print("CONNACK received with code %s." % reason_code)
@@ -27,8 +31,13 @@ def on_connect(client, userdata, flags, reason_code, properties=None):
 
 def on_message(client, userdata, message):
     topic = message.topic
-    payload = json.loads(message.payload.decode('utf-8'))
-    print(f"Message received on topic {topic}: {payload}")
+    payload = message.payload
+
+    # Decrypt the payload
+    decrypted_payload = decrypt(payload, client_private_key)
+    payload_data = json.loads(decrypted_payload.decode('utf-8'))
+
+    print(f"Message received on topic {topic}: {payload_data}")
     
     if "order" in topic:
         print("New order received")
