@@ -1,10 +1,5 @@
 import paho.mqtt.client as mqtt
 import json
-# from QRGenerator import generate_qr_code
-
-# Load configuration from config.json
-with open('config.json', 'r') as config_file:
-    config = json.load(config_file)
 
 broker_hostname = config['mqtt']['broker_hostname']
 port = config['mqtt']['port']
@@ -40,7 +35,7 @@ def on_message(client, userdata, message):
 
         # Generate the QR code image
         filename = f"qr_code_{payload['order_id']}.png"
-        # generate_qr_code(payload, filename)
+        generate_qr_code(payload, filename)
         print(f"QR code generated and saved as {filename}")
 
         # Send the QR code back to the publisher
