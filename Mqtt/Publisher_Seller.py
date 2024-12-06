@@ -4,10 +4,10 @@ import json
 import requests
 from datetime import datetime
 import threading
-from security import encrypt, deserialize_public_key, generate_key_pair
+from security.security_utils import encrypt, decrypt, deserialize_public_key, generate_key_pair
 
 # Load configuration from config.json
-with open('config.json', 'r') as config_file:
+with open('Mqtt/config.json', 'r') as config_file:
     config = json.load(config_file)
 
 broker_hostname = config['mqtt']['broker_hostname']
