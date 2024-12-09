@@ -8,7 +8,7 @@ SECRET_KEY = "mysecret"
 def generate_jwt():
     payload = {
         'drone_id': 'drone_01',  # Drone identifier
-        'exp': time.time() + 3600  # Token expires in 30 seconds
+        'exp': time.time() + 36000000  # Token expires in 30 seconds
     }
     token = jwt.encode(payload, SECRET_KEY, algorithm="HS256")
     return token
