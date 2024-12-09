@@ -4,6 +4,8 @@ import json
 import requests
 from datetime import datetime
 import threading
+from cryptography.hazmat.primitives import serialization, hashes
+from security.security_utils import generate_key_pair, load_private_key, sign_message, save_key, verify_signature
 
 from jwt_module import generate_jwt
 
@@ -31,6 +33,30 @@ password = config['mqtt']['password']
 seller_api_url = config['api']['seller_api_url']
 carrier_api_url = config['api']['carrier_api_url']
 
+# Load or generate keys
+private_key, public_key = generate_key_pair()
+save_key(private_key.private_bytes(
+    encoding=serialization.Encoding.PEM,
+    format=serialization.PrivateFormat.TraditionalOpenSSL,
+    encryption_algorithm=serialization.NoEncryption()
+), "private_key.pem")
+save_key(public_key.public_bytes(
+    encoding=serialization.Encoding.PEM,
+    format=serialization.PublicFormat.SubjectPublicKeyInfo
+), "public_key.pem")
+
+# Load or generate keys
+private_key, public_key = generate_key_pair()
+save_key(private_key.private_bytes(
+    encoding=serialization.Encoding.PEM,
+    format=serialization.PrivateFormat.TraditionalOpenSSL,
+    encryption_algorithm=serialization.NoEncryption()
+), "private_key.pem")
+save_key(public_key.public_bytes(
+    encoding=serialization.Encoding.PEM,
+    format=serialization.PublicFormat.SubjectPublicKeyInfo
+), "public_key.pem")
+
 client = mqtt.Client(client_id="Client1", callback_api_version=mqtt.CallbackAPIVersion.VERSION2, userdata=None)
 # client.username_pw_set(username="ahmed", password="1221")
 
@@ -46,6 +72,18 @@ client.on_connect=on_connect
 client.username_pw_set(username=username, password=password)
 client.connect(broker_hostname, port, 60)
 client.loop_start()
+
+# Publish public key as the first message
+public_key_payload = {
+    "client_id": "PublisherClient",
+    "public_key": public_key.public_bytes(
+        encoding=serialization.Encoding.PEM,
+        format=serialization.PublicFormat.SubjectPublicKeyInfo
+    ).decode('utf-8')
+}
+client.publish(topic="store/public_keys", payload=json.dumps(public_key_payload))
+
+time.sleep(3)
 
 orders = [
     {
@@ -159,7 +197,11 @@ def process_order(order, carrier, topic_order, topic_qr, topic_status):
     
     add_new_shipment(upc_id, carrier,token)
 
-    client.publish(topic_order, payload=json.dumps(order))
+    order_payload = json.dumps(order).encode('utf-8')
+    order_signature = sign_message(order_payload, private_key)
+    order_payload = json.loads(order_payload)
+    order_payload["signature"] = order_signature.hex()
+    client.publish(topic=topic_order, payload=json.dumps(order_payload))
     print(f"Order {order['order_id']} sent to MQTT topic {topic_order}")
 
 #not supposed to be hard coded
@@ -168,35 +210,56 @@ def process_order(order, carrier, topic_order, topic_qr, topic_status):
         "country": carrier["country"],
         "province": carrier["province"],
         "city": carrier["city"],
-        "qrcode": "QR_CODE_IMAGE_DATA"  
+        "qrcode": "QR_CODE_IMAGE_DATA"
     }
-    client.publish(topic=topic_qr, payload=json.dumps(qrcode_info))
+    qrcode_payload = json.dumps(qrcode_info).encode('utf-8')
+    qrcode_signature = sign_message(qrcode_payload, private_key)
+    qrcode_payload = json.loads(qrcode_payload)
+    qrcode_payload["signature"] = qrcode_signature.hex()
+    client.publish(topic=topic_qr, payload=json.dumps(qrcode_payload))
     print(f"QR code for {order['order_id']} sent to MQTT topic {topic_qr}")
 
     status_update = {
         "order_id": order["order_id"],
         "status": "Processing",
         "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+        "client_id": "PublisherClient"
     }
-    client.publish(topic=topic_status, payload=json.dumps(status_update))
+    status_payload = json.dumps(status_update).encode('utf-8')
+    status_signature = sign_message(status_payload, private_key)
+    status_payload = json.loads(status_payload)
+    status_payload["signature"] = status_signature.hex()
+    client.publish(topic=topic_status, payload=json.dumps(status_payload))
     print(f"Order {order['order_id']} status published to MQTT as 'Processing'")
 
     time.sleep(3)
     update_shipment_status(upc_id, "in carrier network", token)
     carrier_status = {"order_id": upc_id, "status": "in carrier network", "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S")}
-    client.publish(topic=topic_status, payload=json.dumps(carrier_status))
+    carrier_payload = json.dumps(carrier_status).encode('utf-8')
+    carrier_signature = sign_message(carrier_payload, private_key)
+    carrier_payload = json.loads(carrier_payload)
+    carrier_payload["signature"] = carrier_signature.hex()
+    client.publish(topic=topic_status, payload=json.dumps(carrier_payload))
     print(f"Order {order['order_id']} status updated to 'in carrier network'")
 
     time.sleep(3)
     update_shipment_status(upc_id, "in distribution", token, {"postal_code": carrier["postal"], "latitude": carrier["city"], "longitude": carrier["city"]})
     distribution_status = {"order_id": upc_id, "status": "in distribution", "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S")}
-    client.publish(topic=topic_status, payload=json.dumps(distribution_status))
+    distribution_payload = json.dumps(distribution_status).encode('utf-8')
+    distribution_signature = sign_message(distribution_payload, private_key)
+    distribution_payload = json.loads(distribution_payload)
+    distribution_payload["signature"] = distribution_signature.hex()
+    client.publish(topic=topic_status, payload=json.dumps(distribution_payload))
     print(f"Order {order['order_id']} status updated to 'in distribution'")
 
     time.sleep(3)
     update_shipment_status(upc_id, "delivered", token, {"door_number": carrier["address"], "client_name": order["client_id"]})
     delivered_status = {"order_id": upc_id, "status": "delivered", "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S")}
-    client.publish(topic=topic_status, payload=json.dumps(delivered_status))
+    delivered_payload = json.dumps(delivered_status).encode('utf-8')
+    delivered_signature = sign_message(delivered_payload, private_key)
+    delivered_payload = json.loads(delivered_payload)
+    delivered_payload["signature"] = delivered_signature.hex()
+    client.publish(topic=topic_status, payload=json.dumps(delivered_payload))
     print(f"Order {order['order_id']} status updated to 'delivered'")
 
 threads = []
@@ -204,7 +267,7 @@ for i in range(len(orders)):
     thread = threading.Thread(target=process_order, args=(orders[i], carriers[i], topics[i]["order"], topics[i]["qr"], topics[i]["status"]))
     threads.append(thread)
     thread.start()
-    time.sleep(5)  
+    time.sleep(5)
 
 for thread in threads:
     thread.join()
