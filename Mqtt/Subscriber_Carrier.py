@@ -1,6 +1,9 @@
 import paho.mqtt.client as mqtt
 import json
 
+with open('config.json', 'r') as config_file:
+    config = json.load(config_file)
+    
 broker_hostname = config['mqtt']['broker_hostname']
 port = config['mqtt']['port']
 order_topic = config['mqtt']['order_topic']
@@ -49,7 +52,7 @@ client.username_pw_set(username=username, password=password)
 client.connect(broker_hostname, port, 60)
 client.loop_start()
 
-try:
+try:                                                                                                                        
     while True:
         pass
 finally:

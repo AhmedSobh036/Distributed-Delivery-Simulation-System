@@ -2,20 +2,24 @@ import requests
 from dash import Dash, html, dcc, Input, Output
 import dash_daq as daq
 import json
+from jwt_module import generate_jwt
 
 def fetch_data():
     seller_url = "http://localhost:5000"  
     carrier_url = "http://localhost:5001"
 
+    token = generate_jwt()
+
+    headers = {"Authorization": token}
     try:
-        seller_response = requests.get(seller_url)
+        seller_response = requests.get(seller_url, headers=headers)
         seller_data = seller_response.json()
     except requests.exceptions.RequestException as e:
         print(f"Error fetching data from Seller API: {e}")
         seller_data = {}
 
     try:
-        carrier_response = requests.get(carrier_url)
+        carrier_response = requests.get(carrier_url, headers=headers)
         carrier_data = carrier_response.json()
     except requests.exceptions.RequestException as e:
         print(f"Error fetching data from Carrier API: {e}")
