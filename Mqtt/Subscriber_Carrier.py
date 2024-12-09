@@ -6,6 +6,10 @@ import json
 # order_topic = "store/order2"
 # qr_topic = "store/qr2"
 
+# Load configuration from config.json
+with open('config.json', 'r') as config_file:
+    config = json.load(config_file)
+    
 broker_hostname = config['mqtt']['broker_hostname']
 port = config['mqtt']['port']
 order_topic = config['mqtt']['order_topic']

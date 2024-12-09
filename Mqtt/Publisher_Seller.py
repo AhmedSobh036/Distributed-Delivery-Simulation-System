@@ -13,6 +13,7 @@ from jwt_module import generate_jwt
 # #neede qr code reader to give back the specific url
 # seller_api_url = "http://localhost:5000" 
 # carrier_api_url = "http://localhost:5001"
+
 # Load configuration from config.json
 with open('config.json', 'r') as config_file:
     config = json.load(config_file)
@@ -30,7 +31,7 @@ password = config['mqtt']['password']
 seller_api_url = config['api']['seller_api_url']
 carrier_api_url = config['api']['carrier_api_url']
 
-client = mqtt.Client(client_id="PublisherClient")
+client = mqtt.Client(client_id="Client1", callback_api_version=mqtt.CallbackAPIVersion.VERSION2, userdata=None)
 # client.username_pw_set(username="ahmed", password="1221")
 
 def on_connect(client, userdata, flags, reason_code, properties):
