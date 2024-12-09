@@ -48,7 +48,6 @@ def on_message(client, userdata, message):
 
         # Generate the QR code image
         filename = f"qr_code_{payload_data['order_id']}.png"
-        generate_qr_code(payload_data, filename)
         print(f"QR code generated and saved as {filename}")
 
         # Send the QR code back to the publisher
