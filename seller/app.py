@@ -7,6 +7,11 @@ orders = {}
 
 @app.route('/', methods=['GET'])
 def get_all_orders():
+    token=request.headers.get("Authorization")
+    
+    if not validate_jwt(token):
+        print("afsdfsdfsdfdsF 3"+token)
+        return jsonify({"error": "invalid token"}), 401
     return jsonify(orders), 200
 
 @app.route('/order/<upc>', methods=['GET'])
@@ -17,10 +22,10 @@ def get_order(upc):
         return jsonify({"error": "Order not found"}), 404
 
     # Return the full order information
-    # token=request.headers.get("Authorization")
-    # if not validate_jwt(token):
-    #     print("sdfdsfsf 1" + order)
-    #     return jsonify({"error": "invalid token"}), 401
+    token=request.headers.get("Authorization")
+    if not validate_jwt(token):
+        print("sdfdsfsf 1" + order)
+        return jsonify({"error": "invalid token"}), 401
     return jsonify(order), 200
 
 
