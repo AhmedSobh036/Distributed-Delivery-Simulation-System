@@ -6,6 +6,7 @@ from datetime import datetime
 import threading
 from cryptography.hazmat.primitives import serialization, hashes
 from security.security_utils import generate_key_pair, load_private_key, sign_message, save_key, verify_signature
+import QRReader
 
 # from camera import camera
 from jwt_module import generate_jwt
@@ -174,6 +175,10 @@ def add_new_shipment(upc_id, carrier_data, token):
             "address": carrier_data["address"]
         }
     }
+        # use qrData to update request.put
+    # qrData= QRReader.QRReader.read_qr_code()
+        #time.sleep(5)
+
     response = requests.post(f"{carrier_api_url}/shipment", json=shipment_data, headers=headers)
     if response.status_code == 201:
         print(f"Shipment added to Carrier API: {response.json()}")
@@ -185,7 +190,11 @@ def update_shipment_status(upc_id, state, token, location_info=None):
         "Authorization": token
     }
     payload = {"state": state, "location_info": location_info}
+    # use qrData to update request.put
+    # qrData= QRReader.QRReader.read_qr_code()
+    #time.sleep(5)
     response = requests.put(f"{carrier_api_url}/shipment/{upc_id}", json=payload, headers=headers)
+    
     if response.status_code == 200:
         print(f"Shipment {upc_id} updated in Carrier API: {response.json()}")
     else:

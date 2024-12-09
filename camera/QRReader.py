@@ -18,7 +18,7 @@ class QRReader:
             (x, y, w, h) = qr_code.rect
             qr_data = qr_code.data.decode("utf-8")
             qr_type = qr_code.type
-            print(f"Found QR code: {qr_data} of type: {qr_type}")
+            return ({qr_data})
 
     def start_scanning(self):
         while True:
