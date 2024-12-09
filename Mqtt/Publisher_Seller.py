@@ -5,7 +5,7 @@ import requests
 from datetime import datetime
 import threading
 
-from camera import camera
+# from camera import camera
 from jwt_module import generate_jwt
 
 # broker_hostname = "localhost"
@@ -35,7 +35,7 @@ carrier_api_url = config['api']['carrier_api_url']
 client = mqtt.Client(client_id="Client1", callback_api_version=mqtt.CallbackAPIVersion.VERSION2, userdata=None)
 # client.username_pw_set(username="ahmed", password="1221")
 
-cam= camera.Camera
+# cam= camera.Camera
 
 def on_connect(client, userdata, flags, reason_code, properties):
     print("CONNACK received with code %s." % reason_code)
@@ -201,7 +201,8 @@ def process_order(order, carrier, topic_order, topic_qr, topic_status):
     delivered_status = {"order_id": upc_id, "status": "delivered", "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S")}
     client.publish(topic=topic_status, payload=json.dumps(delivered_status))
     print(f"Order {order['order_id']} status updated to 'delivered'")
-    cam.takePicture()
+    # cam.takePicture()
+    print("***SNAP***")
     print(f"proof of delivery has been taken for order {order['order_id']}")
     
 
