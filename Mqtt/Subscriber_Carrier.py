@@ -3,7 +3,7 @@ import json
 from security.security_utils import decrypt, generate_key_pair
 
 # Load configuration from config.json
-with open('Mqtt/config.json', 'r') as config_file:
+with open('config.json', 'r') as config_file:
     config = json.load(config_file)
 
 broker_hostname = config['mqtt']['broker_hostname']
