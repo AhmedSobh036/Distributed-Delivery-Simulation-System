@@ -46,4 +46,8 @@ typing_extensions==4.12.2
 urllib3==2.2.3
 v4l2-python3==0.3.5
 Werkzeug==3.0.4
+<<<<<<< HEAD
 zipp==3.20.2
+=======
+zipp==3.20.2
+>>>>>>> af2b0f217160a59fcd95eaaafa9bd06ca2c48827

@@ -7,21 +7,31 @@ import threading
 
 from jwt_module import generate_jwt
 
-broker_hostname = "localhost"
-port = 1883
+# broker_hostname = "localhost"
+# port = 1883
 
-#neede qr code reader to give back the specific url
-seller_api_url = "http://localhost:5000" 
-carrier_api_url = "http://localhost:5001"
+# #neede qr code reader to give back the specific url
+# seller_api_url = "http://localhost:5000" 
+# carrier_api_url = "http://localhost:5001"
+# Load configuration from config.json
+with open('config.json', 'r') as config_file:
+    config = json.load(config_file)
 
+broker_hostname = config['mqtt']['broker_hostname']
+port = config['mqtt']['port']
 topics = [
     {"order": "store/order1", "qr": "store/qr1", "status": "store/status1"},
     {"order": "store/order2", "qr": "store/qr2", "status": "store/status2"},
     {"order": "store/order3", "qr": "store/qr3", "status": "store/status3"}
 ]
+username = config['mqtt']['username']
+password = config['mqtt']['password']
+
+seller_api_url = config['api']['seller_api_url']
+carrier_api_url = config['api']['carrier_api_url']
 
 client = mqtt.Client(client_id="PublisherClient")
-client.username_pw_set(username="ahmed", password="1221")
+# client.username_pw_set(username="ahmed", password="1221")
 
 def on_connect(client, userdata, flags, reason_code, properties):
     print("CONNACK received with code %s." % reason_code)
@@ -32,6 +42,7 @@ def on_connect(client, userdata, flags, reason_code, properties):
         client.disconnect()
         
 client.on_connect=on_connect
+client.username_pw_set(username=username, password=password)
 client.connect(broker_hostname, port, 60)
 client.loop_start()
 
