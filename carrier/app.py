@@ -14,6 +14,7 @@ def get_shipment(upc):
     token=request.headers.get("Authorization")
     
     if not validate_jwt(token):
+        print("afsdfsdfsdfdsF 3"+token)
         return jsonify({"error": "invalid token"}), 401
     
     shipment = shipments.get(upc)
@@ -44,6 +45,7 @@ def get_shipment(upc):
 def add_shipment():
     token=request.headers.get("Authorization")
     if not validate_jwt(token):
+        print("sdfdsfsf 4" + order)
         return jsonify({"error": "invalid token"}), 401
     
     data = request.get_json()
@@ -70,6 +72,7 @@ def update_shipment(upc):
     token=request.headers.get("Authorization")
     
     if not validate_jwt(token):
+        print(token)
         return jsonify({"error": "invalid token"}), 401
     
     shipment = shipments.get(upc)

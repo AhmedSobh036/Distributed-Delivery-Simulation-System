@@ -19,6 +19,7 @@ def get_order(upc):
     # Return the full order information
     token=request.headers.get("Authorization")
     if not validate_jwt(token):
+        print("sdfdsfsf 1" + order)
         return jsonify({"error": "invalid token"}), 401
     return jsonify(order), 200
 
@@ -28,6 +29,7 @@ def get_order(upc):
 def add_order():
     token=request.headers.get("Authorization")
     if not validate_jwt(token):
+        print("sdfdsfsf 2" + order)
         return jsonify({"error": "invalid token"}), 401
         
     
