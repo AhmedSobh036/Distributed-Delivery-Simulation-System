@@ -30,11 +30,13 @@ def decrypt(ciphertext, private_key):
         )
     )
 
-def serialize_public_key(public_key):
-    return public_key.public_bytes(
+
+def serialize_private_key(private_key):
+    return private_key.private_bytes(
         encoding=serialization.Encoding.PEM,
-        format=serialization.PublicFormat.SubjectPublicKeyInfo
+        format=serialization.PrivateFormat.PKCS8,
+        encryption_algorithm=serialization.NoEncryption()
     )
 
-def deserialize_public_key(public_key_bytes):
-    return serialization.load_pem_public_key(public_key_bytes)
+def deserialize_private_key(private_key_bytes):
+    return serialization.load_pem_private_key(private_key_bytes, password=None)
