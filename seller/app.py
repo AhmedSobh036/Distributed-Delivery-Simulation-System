@@ -9,25 +9,16 @@ orders = {}
 def get_all_orders():
     return jsonify(orders), 200
 
-@app.route('/order/<upc>/<location>', methods=['GET'])
-def get_order(upc, location):
+@app.route('/order/<upc>', methods=['GET'])
+def get_order(upc):
+    # Fetch the order by UPC_ID
     order = orders.get(upc)
     if not order:
         return jsonify({"error": "Order not found"}), 404
 
-    response = {"UPC_ID": upc, "datetime": order["date_time"]}
-    
-    if location == "country_destination":
-        response["country"] = order["carrier_info"]["country"]
-    elif location == "postal_code_destination":
-        response["postal_code"] = order["carrier_info"]["postal"]
-    elif location == "door_destination":
-        response["door_number"] = order["carrier_info"]["address"]
-        response["client_name"] = order["client_info"]["name"]
-    else:
-        return jsonify({"error": "Invalid location"}), 400
+    # Return the full order information
+    return jsonify(order), 200
 
-    return jsonify(response), 200
 
 # Endpoint to add a new order
 @app.route('/order', methods=['POST'])
