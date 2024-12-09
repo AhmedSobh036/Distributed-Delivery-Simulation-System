@@ -11,11 +11,11 @@ def get_all_shipments():
 
 @app.route('/shipment/<upc>', methods=['GET'])
 def get_shipment(upc):
-    token=request.headers.get("Authorization")
+    #token=request.headers.get("Authorization")
     
-    if not validate_jwt(token):
-        print("afsdfsdfsdfdsF 3"+token)
-        return jsonify({"error": "invalid token"}), 401
+    # if not validate_jwt(token):
+    #     print("afsdfsdfsdfdsF 3"+token)
+    #     return jsonify({"error": "invalid token"}), 401
     
     shipment = shipments.get(upc)
     if not shipment:

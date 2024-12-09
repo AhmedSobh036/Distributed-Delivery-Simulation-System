@@ -1,12 +1,6 @@
 import paho.mqtt.client as mqtt
 import json
-# broker_hostname = "localhost"
-# port = 1883
 
-# order_topic = "store/order2"
-# qr_topic = "store/qr2"
-
-# Load configuration from config.json
 with open('config.json', 'r') as config_file:
     config = json.load(config_file)
     
