@@ -1,18 +1,21 @@
 import requests
 from dash import Dash, html, dcc, Input, Output
 from dash.exceptions import PreventUpdate
-
+from jwt_module import generate_jwt
 # Function to fetch data for a specific order using UPC_ID
 def fetch_order_data(upc_id):
     seller_url = f"http://localhost:5000/order/{upc_id}"
     carrier_url = f"http://localhost:5001/shipment/{upc_id}"
 
+    token = generate_jwt()
+
+    headers = {"Authorization": token}
     seller_data = {}
     carrier_data = {}
 
     try:
         # Fetch order from Seller API
-        seller_response = requests.get(seller_url)
+        seller_response = requests.get(seller_url, headers=headers)
         if seller_response.status_code == 200:
             seller_data = seller_response.json()
         else:
@@ -22,7 +25,7 @@ def fetch_order_data(upc_id):
 
     try:
         # Fetch shipment from Carrier API
-        carrier_response = requests.get(carrier_url)
+        carrier_response = requests.get(carrier_url, headers=headers)
         if carrier_response.status_code == 200:
             carrier_data = carrier_response.json()
         else:
