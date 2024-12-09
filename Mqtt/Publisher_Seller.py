@@ -51,6 +51,8 @@ public_key_payload = {
 }
 client.publish(topic="store/public_keys", payload=json.dumps(public_key_payload))
 
+time.sleep(3)
+
 orders = [
     {
         "client_id": "001",
