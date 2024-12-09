@@ -32,7 +32,6 @@ def fetch_data():
             "state": shipment.get("state", "Unknown"),
             "location": f"{shipment.get('city', '')}, {shipment.get('province', '')}",
             "datetime": shipment.get("datetime", ""),
-            "upc": upc  # Add UPC here for filtering
         })
 
     return combined_data
@@ -42,34 +41,24 @@ app = Dash(__name__)
 app.layout = html.Div([
     html.H1("Order and Shipment Dashboard"),
 
-    # Input field to filter by UPC ID
-    html.Label("Enter UPC ID to filter order:"),
-    dcc.Input(id="upc-id-input", type="text", placeholder="Enter UPC ID"),
-
     html.Div(id='order-container'),
 
     dcc.Interval(
         id='interval-component',
-        interval=1000, 
+        interval= 1000, 
         n_intervals=0
     ),
 ])
 
 @app.callback(
     Output('order-container', 'children'),
-    [Input('interval-component', 'n_intervals'),
-     Input('upc-id-input', 'value')]  # Adding the UPC input to the callback
+    Input('interval-component', 'n_intervals')
 )
-def update_dashboard(n_intervals, upc_id):
+def update_dashboard(n_intervals):
     live_data = fetch_data()
 
-    # Filter orders if UPC ID is provided
-    if upc_id:
-        live_data = [data for data in live_data if data['upc'] == upc_id]
-
-    # Display filtered or all orders
     order_elements = []
-    for data in live_data:
+    for i, data in enumerate(live_data):
         order_elements.append(
             html.Div([
                 html.P(f"Client Name: {data['client_name']}"),
@@ -79,7 +68,7 @@ def update_dashboard(n_intervals, upc_id):
                 html.P(f"Shipment Status: {data['state']}"),
                 html.P(f"Location: {data['location']}"),
                 html.P(f"Last Updated: {data['datetime']}"),
-                html.Hr()
+                html.Hr() 
             ], style={'margin': '10px', 'padding': '10px', 'border': '1px solid #ccc'})
         )
 
