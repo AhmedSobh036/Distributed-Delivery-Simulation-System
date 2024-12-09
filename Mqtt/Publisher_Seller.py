@@ -158,7 +158,7 @@ def process_order(order, carrier, topic_order, topic_qr, topic_status):
     
     add_new_shipment(upc_id, carrier,token)
 
-    client.publish(topic=topic_order, payload=json.dumps(order))
+    client.publish(topic_order, payload=json.dumps(order))
     print(f"Order {order['order_id']} sent to MQTT topic {topic_order}")
 
 #not supposed to be hard coded
