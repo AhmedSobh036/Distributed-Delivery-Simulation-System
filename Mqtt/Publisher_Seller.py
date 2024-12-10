@@ -7,13 +7,6 @@ import threading
 
 from jwt_module import generate_jwt
 
-# broker_hostname = "localhost"
-# port = 1883
-
-# #neede qr code reader to give back the specific url
-# seller_api_url = "http://localhost:5000" 
-# carrier_api_url = "http://localhost:5001"
-
 # Load configuration from config.json
 with open('config.json', 'r') as config_file:
     config = json.load(config_file)
