@@ -1,0 +1,1314 @@
+1733761139: mosquitto version 2.0.20 starting
+1733761139: Config loaded from /mosquitto/config/mosquitto.conf.
+1733761139: Opening ipv4 listen socket on port 1883.
+1733761139: Opening ipv6 listen socket on port 1883.
+1733761139: mosquitto version 2.0.20 running
+1733761159: New connection from 172.18.0.1:36996 on port 1883.
+1733761159: New client connected from 172.18.0.1:36996 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733761168: New connection from 172.18.0.1:37004 on port 1883.
+1733761168: New client connected from 172.18.0.1:37004 as CarrierClient (p2, c1, k60, u'ahmed').
+1733761240: New connection from 172.18.0.1:45226 on port 1883.
+1733761240: New client connected from 172.18.0.1:45226 as PublisherClient (p2, c1, k60, u'ahmed').
+1733761259: Client PublisherClient closed its connection.
+1733761991: New connection from 172.18.0.1:54350 on port 1883.
+1733761991: New client connected from 172.18.0.1:54350 as PublisherClient (p2, c1, k60, u'ahmed').
+1733762011: Client PublisherClient closed its connection.
+1733762940: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1733763266: Client SubscriberClient closed its connection.
+1733763266: Client CarrierClient closed its connection.
+1733763266: mosquitto version 2.0.20 terminating
+1733763266: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1733764965: mosquitto version 2.0.20 starting
+1733764965: Config loaded from /mosquitto/config/mosquitto.conf.
+1733764965: Opening ipv4 listen socket on port 1883.
+1733764965: Opening ipv6 listen socket on port 1883.
+1733764965: mosquitto version 2.0.20 running
+1733764975: New connection from 172.18.0.1:41136 on port 1883.
+1733764975: New client connected from 172.18.0.1:41136 as CarrierClient (p2, c1, k60, u'ahmed').
+1733764993: New connection from 172.18.0.1:49354 on port 1883.
+1733764993: New client connected from 172.18.0.1:49354 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733766598: New connection from 172.18.0.1:53320 on port 1883.
+1733766598: New client connected from 172.18.0.1:53320 as PublisherClient (p2, c1, k60, u'ahmed').
+1733766613: Client PublisherClient closed its connection.
+1733766665: New connection from 172.18.0.1:45782 on port 1883.
+1733766665: New client connected from 172.18.0.1:45782 as PublisherClient (p2, c1, k60, u'ahmed').
+1733766680: Client PublisherClient closed its connection.
+1733766723: New connection from 172.18.0.1:41638 on port 1883.
+1733766723: New client connected from 172.18.0.1:41638 as PublisherClient (p2, c1, k60, u'ahmed').
+1733766731: Client PublisherClient closed its connection.
+1733766733: New connection from 172.18.0.1:37038 on port 1883.
+1733766733: New client connected from 172.18.0.1:37038 as PublisherClient (p2, c1, k60, u'ahmed').
+1733766748: Client PublisherClient closed its connection.
+1733767192: mosquitto version 2.0.20 starting
+1733767192: Config loaded from /mosquitto/config/mosquitto.conf.
+1733767192: Opening ipv4 listen socket on port 1883.
+1733767192: Opening ipv6 listen socket on port 1883.
+1733767192: mosquitto version 2.0.20 running
+1733767194: New connection from 172.18.0.1:43072 on port 1883.
+1733767194: New client connected from 172.18.0.1:43072 as CarrierClient (p2, c1, k60, u'ahmed').
+1733767226: New connection from 172.18.0.1:48534 on port 1883.
+1733767226: New client connected from 172.18.0.1:48534 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733767242: New connection from 172.18.0.1:56000 on port 1883.
+1733767242: New client connected from 172.18.0.1:56000 as Client1 (p2, c1, k60, u'ahmed').
+1733767257: Client Client1 closed its connection.
+1733767313: New connection from 172.18.0.1:59938 on port 1883.
+1733767313: New client connected from 172.18.0.1:59938 as Client1 (p2, c1, k60, u'ahmed').
+1733767328: Client Client1 closed its connection.
+1733767483: New connection from 172.18.0.1:43966 on port 1883.
+1733767483: New client connected from 172.18.0.1:43966 as Client1 (p2, c1, k60, u'ahmed').
+1733767498: Client Client1 closed its connection.
+1733767677: New connection from 172.18.0.1:52678 on port 1883.
+1733767677: New client connected from 172.18.0.1:52678 as Client1 (p2, c1, k60, u'ahmed').
+1733767689: Client Client1 closed its connection.
+1733768031: New connection from 172.18.0.1:36550 on port 1883.
+1733768031: New client connected from 172.18.0.1:36550 as Client1 (p2, c1, k60, u'ahmed').
+1733768046: Client Client1 closed its connection.
+1733768092: New connection from 172.18.0.1:34200 on port 1883.
+1733768092: New client connected from 172.18.0.1:34200 as Client1 (p2, c1, k60, u'ahmed').
+1733768107: Client Client1 closed its connection.
+1733768144: New connection from 172.18.0.1:38330 on port 1883.
+1733768144: New client connected from 172.18.0.1:38330 as Client1 (p2, c1, k60, u'ahmed').
+1733768160: Client Client1 closed its connection.
+1733768251: New connection from 172.18.0.1:33632 on port 1883.
+1733768251: New client connected from 172.18.0.1:33632 as Client1 (p2, c1, k60, u'ahmed').
+1733768266: Client Client1 closed its connection.
+1733768515: New connection from 172.18.0.1:36000 on port 1883.
+1733768515: New client connected from 172.18.0.1:36000 as Client1 (p2, c1, k60, u'ahmed').
+1733768523: Client Client1 closed its connection.
+1733768525: New connection from 172.18.0.1:54904 on port 1883.
+1733768525: New client connected from 172.18.0.1:54904 as Client1 (p2, c1, k60, u'ahmed').
+1733768540: Client Client1 closed its connection.
+1733768558: New connection from 172.18.0.1:52178 on port 1883.
+1733768558: New client connected from 172.18.0.1:52178 as Client1 (p2, c1, k60, u'ahmed').
+1733768573: Client Client1 closed its connection.
+1733768598: New connection from 172.18.0.1:42680 on port 1883.
+1733768598: New client connected from 172.18.0.1:42680 as Client1 (p2, c1, k60, u'ahmed').
+1733768618: Client Client1 closed its connection.
+1733768631: New connection from 172.18.0.1:38478 on port 1883.
+1733768631: New client connected from 172.18.0.1:38478 as PublisherClient (p2, c1, k60, u'ahmed').
+1733768647: Client PublisherClient closed its connection.
+1733768662: New connection from 172.18.0.1:43676 on port 1883.
+1733768662: New client connected from 172.18.0.1:43676 as PublisherClient (p2, c1, k60, u'ahmed').
+1733768677: Client PublisherClient closed its connection.
+1733768680: Client CarrierClient has exceeded timeout, disconnecting.
+1733768741: New connection from 172.18.0.1:59842 on port 1883.
+1733768741: New client connected from 172.18.0.1:59842 as PublisherClient (p2, c1, k60, u'ahmed').
+1733768756: Client PublisherClient closed its connection.
+1733768759: New connection from 172.18.0.1:59734 on port 1883.
+1733768759: New client connected from 172.18.0.1:59734 as Client1 (p2, c1, k60, u'ahmed').
+1733768779: Client Client1 closed its connection.
+1733768993: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1733769013: New connection from 172.18.0.1:59120 on port 1883.
+1733769013: New client connected from 172.18.0.1:59120 as CarrierClient (p2, c1, k60, u'ahmed').
+1733769034: Client CarrierClient closed its connection.
+1733769036: New connection from 172.18.0.1:54628 on port 1883.
+1733769036: New client connected from 172.18.0.1:54628 as CarrierClient (p2, c1, k60, u'ahmed').
+1733769040: Client CarrierClient closed its connection.
+1733769082: New connection from 172.18.0.1:40738 on port 1883.
+1733769082: New client connected from 172.18.0.1:40738 as Client1 (p2, c1, k60, u'ahmed').
+1733769101: Client Client1 closed its connection.
+1733769256: New connection from 172.18.0.1:45814 on port 1883.
+1733769256: New client connected from 172.18.0.1:45814 as PublisherClient (p2, c1, k60, u'ahmed').
+1733769271: Client PublisherClient closed its connection.
+1733769765: New connection from 172.18.0.1:51554 on port 1883.
+1733769765: New client connected from 172.18.0.1:51554 as PublisherClient (p2, c1, k60, u'ahmed').
+1733769781: Client PublisherClient closed its connection.
+1733769837: New connection from 172.18.0.1:46312 on port 1883.
+1733769837: New client connected from 172.18.0.1:46312 as PublisherClient (p2, c1, k60, u'ahmed').
+1733769852: Client PublisherClient closed its connection.
+1733769926: New connection from 172.18.0.1:59654 on port 1883.
+1733769926: New client connected from 172.18.0.1:59654 as PublisherClient (p2, c1, k60, u'ahmed').
+1733769941: Client PublisherClient closed its connection.
+1733770022: New connection from 172.18.0.1:44132 on port 1883.
+1733770022: New client connected from 172.18.0.1:44132 as CarrierClient (p2, c1, k60, u'ahmed').
+1733770040: New connection from 172.18.0.1:42716 on port 1883.
+1733770040: Client SubscriberClient already connected, closing old connection.
+1733770040: New client connected from 172.18.0.1:42716 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770042: New connection from 172.18.0.1:42728 on port 1883.
+1733770042: Client SubscriberClient already connected, closing old connection.
+1733770042: New client connected from 172.18.0.1:42728 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770043: New connection from 172.18.0.1:42730 on port 1883.
+1733770043: Client SubscriberClient already connected, closing old connection.
+1733770043: New client connected from 172.18.0.1:42730 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770044: New connection from 172.18.0.1:42738 on port 1883.
+1733770044: Client SubscriberClient already connected, closing old connection.
+1733770044: New client connected from 172.18.0.1:42738 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770045: New connection from 172.18.0.1:33008 on port 1883.
+1733770045: Client SubscriberClient already connected, closing old connection.
+1733770045: New client connected from 172.18.0.1:33008 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770046: New connection from 172.18.0.1:33014 on port 1883.
+1733770046: Client SubscriberClient already connected, closing old connection.
+1733770046: New client connected from 172.18.0.1:33014 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770047: New connection from 172.18.0.1:33020 on port 1883.
+1733770047: Client SubscriberClient already connected, closing old connection.
+1733770047: New client connected from 172.18.0.1:33020 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770048: New connection from 172.18.0.1:33022 on port 1883.
+1733770048: Client SubscriberClient already connected, closing old connection.
+1733770048: New client connected from 172.18.0.1:33022 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770049: New connection from 172.18.0.1:33032 on port 1883.
+1733770049: Client SubscriberClient already connected, closing old connection.
+1733770049: New client connected from 172.18.0.1:33032 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770050: New connection from 172.18.0.1:33036 on port 1883.
+1733770050: Client SubscriberClient already connected, closing old connection.
+1733770050: New client connected from 172.18.0.1:33036 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770051: New connection from 172.18.0.1:33052 on port 1883.
+1733770051: Client SubscriberClient already connected, closing old connection.
+1733770051: New client connected from 172.18.0.1:33052 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770052: New connection from 172.18.0.1:33058 on port 1883.
+1733770052: Client SubscriberClient already connected, closing old connection.
+1733770052: New client connected from 172.18.0.1:33058 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770053: New connection from 172.18.0.1:33070 on port 1883.
+1733770053: Client SubscriberClient already connected, closing old connection.
+1733770053: New client connected from 172.18.0.1:33070 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770054: New connection from 172.18.0.1:33144 on port 1883.
+1733770054: Client SubscriberClient already connected, closing old connection.
+1733770054: New client connected from 172.18.0.1:33144 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770055: New connection from 172.18.0.1:33152 on port 1883.
+1733770055: Client SubscriberClient already connected, closing old connection.
+1733770055: New client connected from 172.18.0.1:33152 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770055: New connection from 172.18.0.1:33164 on port 1883.
+1733770055: New client connected from 172.18.0.1:33164 as PublisherClient (p2, c1, k60, u'ahmed').
+1733770056: New connection from 172.18.0.1:33178 on port 1883.
+1733770056: Client SubscriberClient already connected, closing old connection.
+1733770056: New client connected from 172.18.0.1:33178 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770057: New connection from 172.18.0.1:33180 on port 1883.
+1733770057: Client SubscriberClient already connected, closing old connection.
+1733770057: New client connected from 172.18.0.1:33180 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770058: New connection from 172.18.0.1:33182 on port 1883.
+1733770058: Client SubscriberClient already connected, closing old connection.
+1733770058: New client connected from 172.18.0.1:33182 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770059: New connection from 172.18.0.1:33184 on port 1883.
+1733770059: Client SubscriberClient already connected, closing old connection.
+1733770059: New client connected from 172.18.0.1:33184 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770060: New connection from 172.18.0.1:33192 on port 1883.
+1733770060: Client SubscriberClient already connected, closing old connection.
+1733770060: New client connected from 172.18.0.1:33192 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770061: New connection from 172.18.0.1:33208 on port 1883.
+1733770061: Client SubscriberClient already connected, closing old connection.
+1733770061: New client connected from 172.18.0.1:33208 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770062: New connection from 172.18.0.1:33222 on port 1883.
+1733770062: Client SubscriberClient already connected, closing old connection.
+1733770062: New client connected from 172.18.0.1:33222 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770063: New connection from 172.18.0.1:33232 on port 1883.
+1733770063: Client SubscriberClient already connected, closing old connection.
+1733770063: New client connected from 172.18.0.1:33232 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770064: New connection from 172.18.0.1:33636 on port 1883.
+1733770064: Client SubscriberClient already connected, closing old connection.
+1733770064: New client connected from 172.18.0.1:33636 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770065: New connection from 172.18.0.1:33644 on port 1883.
+1733770066: Client SubscriberClient already connected, closing old connection.
+1733770066: New client connected from 172.18.0.1:33644 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770067: New connection from 172.18.0.1:33654 on port 1883.
+1733770067: Client SubscriberClient already connected, closing old connection.
+1733770067: New client connected from 172.18.0.1:33654 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770068: New connection from 172.18.0.1:33664 on port 1883.
+1733770068: Client SubscriberClient already connected, closing old connection.
+1733770068: New client connected from 172.18.0.1:33664 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770069: New connection from 172.18.0.1:33668 on port 1883.
+1733770069: Client SubscriberClient already connected, closing old connection.
+1733770069: New client connected from 172.18.0.1:33668 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770070: New connection from 172.18.0.1:33680 on port 1883.
+1733770070: Client SubscriberClient already connected, closing old connection.
+1733770070: New client connected from 172.18.0.1:33680 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770070: Client PublisherClient closed its connection.
+1733770071: New connection from 172.18.0.1:33686 on port 1883.
+1733770071: Client SubscriberClient already connected, closing old connection.
+1733770071: New client connected from 172.18.0.1:33686 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770072: New connection from 172.18.0.1:33698 on port 1883.
+1733770072: Client SubscriberClient already connected, closing old connection.
+1733770072: New client connected from 172.18.0.1:33698 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770073: New connection from 172.18.0.1:33708 on port 1883.
+1733770073: Client SubscriberClient already connected, closing old connection.
+1733770073: New client connected from 172.18.0.1:33708 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770074: New connection from 172.18.0.1:33712 on port 1883.
+1733770074: Client SubscriberClient already connected, closing old connection.
+1733770074: New client connected from 172.18.0.1:33712 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770075: New connection from 172.18.0.1:57158 on port 1883.
+1733770075: Client SubscriberClient already connected, closing old connection.
+1733770075: New client connected from 172.18.0.1:57158 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770076: New connection from 172.18.0.1:57166 on port 1883.
+1733770076: Client SubscriberClient already connected, closing old connection.
+1733770076: New client connected from 172.18.0.1:57166 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770077: New connection from 172.18.0.1:57180 on port 1883.
+1733770077: Client SubscriberClient already connected, closing old connection.
+1733770077: New client connected from 172.18.0.1:57180 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770078: New connection from 172.18.0.1:57188 on port 1883.
+1733770078: Client SubscriberClient already connected, closing old connection.
+1733770078: New client connected from 172.18.0.1:57188 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770079: New connection from 172.18.0.1:57194 on port 1883.
+1733770079: Client SubscriberClient already connected, closing old connection.
+1733770079: New client connected from 172.18.0.1:57194 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770080: New connection from 172.18.0.1:57198 on port 1883.
+1733770080: Client SubscriberClient already connected, closing old connection.
+1733770080: New client connected from 172.18.0.1:57198 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770081: New connection from 172.18.0.1:57210 on port 1883.
+1733770081: Client SubscriberClient already connected, closing old connection.
+1733770081: New client connected from 172.18.0.1:57210 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770082: New connection from 172.18.0.1:57216 on port 1883.
+1733770082: Client SubscriberClient already connected, closing old connection.
+1733770082: New client connected from 172.18.0.1:57216 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770083: New connection from 172.18.0.1:57230 on port 1883.
+1733770083: Client SubscriberClient already connected, closing old connection.
+1733770083: New client connected from 172.18.0.1:57230 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770084: New connection from 172.18.0.1:52492 on port 1883.
+1733770084: Client SubscriberClient already connected, closing old connection.
+1733770084: New client connected from 172.18.0.1:52492 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770085: New connection from 172.18.0.1:52494 on port 1883.
+1733770085: Client SubscriberClient already connected, closing old connection.
+1733770085: New client connected from 172.18.0.1:52494 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770086: New connection from 172.18.0.1:52496 on port 1883.
+1733770086: Client SubscriberClient already connected, closing old connection.
+1733770086: New client connected from 172.18.0.1:52496 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770087: New connection from 172.18.0.1:52502 on port 1883.
+1733770087: Client SubscriberClient already connected, closing old connection.
+1733770087: New client connected from 172.18.0.1:52502 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770088: New connection from 172.18.0.1:52516 on port 1883.
+1733770088: Client SubscriberClient already connected, closing old connection.
+1733770088: New client connected from 172.18.0.1:52516 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770089: New connection from 172.18.0.1:52518 on port 1883.
+1733770089: Client SubscriberClient already connected, closing old connection.
+1733770089: New client connected from 172.18.0.1:52518 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770090: New connection from 172.18.0.1:52520 on port 1883.
+1733770090: Client SubscriberClient already connected, closing old connection.
+1733770090: New client connected from 172.18.0.1:52520 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770091: New connection from 172.18.0.1:52530 on port 1883.
+1733770092: Client SubscriberClient already connected, closing old connection.
+1733770092: New client connected from 172.18.0.1:52530 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770093: New connection from 172.18.0.1:52534 on port 1883.
+1733770093: Client SubscriberClient already connected, closing old connection.
+1733770093: New client connected from 172.18.0.1:52534 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770094: New connection from 172.18.0.1:52550 on port 1883.
+1733770094: Client SubscriberClient already connected, closing old connection.
+1733770094: New client connected from 172.18.0.1:52550 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770095: New connection from 172.18.0.1:60420 on port 1883.
+1733770095: Client SubscriberClient already connected, closing old connection.
+1733770095: New client connected from 172.18.0.1:60420 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770096: New connection from 172.18.0.1:60432 on port 1883.
+1733770096: Client SubscriberClient already connected, closing old connection.
+1733770096: New client connected from 172.18.0.1:60432 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770097: New connection from 172.18.0.1:60436 on port 1883.
+1733770097: Client SubscriberClient already connected, closing old connection.
+1733770097: New client connected from 172.18.0.1:60436 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770098: New connection from 172.18.0.1:60450 on port 1883.
+1733770098: Client SubscriberClient already connected, closing old connection.
+1733770098: New client connected from 172.18.0.1:60450 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770099: New connection from 172.18.0.1:60456 on port 1883.
+1733770099: Client SubscriberClient already connected, closing old connection.
+1733770099: New client connected from 172.18.0.1:60456 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770099: Client SubscriberClient closed its connection.
+1733770100: New connection from 172.18.0.1:60470 on port 1883.
+1733770100: New client connected from 172.18.0.1:60470 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770102: Client CarrierClient closed its connection.
+1733770416: New connection from 172.18.0.1:54974 on port 1883.
+1733770416: New client connected from 172.18.0.1:54974 as CarrierClient (p2, c1, k60, u'ahmed').
+1733770420: Client SubscriberClient closed its connection.
+1733770422: New connection from 172.18.0.1:54990 on port 1883.
+1733770422: New client connected from 172.18.0.1:54990 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770426: New connection from 172.18.0.1:54948 on port 1883.
+1733770426: New client connected from 172.18.0.1:54948 as PublisherClient (p2, c1, k60, u'ahmed').
+1733770447: Client PublisherClient closed its connection.
+1733770510: Client CarrierClient has exceeded timeout, disconnecting.
+1733770626: Client SubscriberClient closed its connection.
+1733770794: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1733770857: New connection from 172.18.0.1:47488 on port 1883.
+1733770857: New client connected from 172.18.0.1:47488 as PublisherClient (p2, c1, k60, u'ahmed').
+1733770874: New connection from 172.18.0.1:41858 on port 1883.
+1733770874: New client connected from 172.18.0.1:41858 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770876: Client PublisherClient closed its connection.
+1733770877: New connection from 172.18.0.1:33934 on port 1883.
+1733770877: New client connected from 172.18.0.1:33934 as CarrierClient (p2, c1, k60, u'ahmed').
+1733770913: Client SubscriberClient closed its connection.
+1733770914: New connection from 172.18.0.1:34514 on port 1883.
+1733770914: New client connected from 172.18.0.1:34514 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770921: New connection from 172.18.0.1:46188 on port 1883.
+1733770921: New client connected from 172.18.0.1:46188 as PublisherClient (p2, c1, k60, u'ahmed').
+1733770938: Client PublisherClient closed its connection.
+1733770967: New connection from 172.18.0.1:45318 on port 1883.
+1733770967: Client CarrierClient already connected, closing old connection.
+1733770967: New client connected from 172.18.0.1:45318 as CarrierClient (p2, c1, k60, u'ahmed').
+1733770971: New connection from 172.18.0.1:45322 on port 1883.
+1733770971: Client SubscriberClient already connected, closing old connection.
+1733770971: New client connected from 172.18.0.1:45322 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733770975: New connection from 172.18.0.1:36574 on port 1883.
+1733770975: New client connected from 172.18.0.1:36574 as Client1 (p2, c1, k60, u'ahmed').
+1733770995: Client Client1 closed its connection.
+1733771062: Client CarrierClient has exceeded timeout, disconnecting.
+1733771076: New connection from 172.18.0.1:35000 on port 1883.
+1733771076: Client SubscriberClient already connected, closing old connection.
+1733771076: New client connected from 172.18.0.1:35000 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771077: New connection from 172.18.0.1:35010 on port 1883.
+1733771077: Client SubscriberClient already connected, closing old connection.
+1733771077: New client connected from 172.18.0.1:35010 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771078: New connection from 172.18.0.1:35020 on port 1883.
+1733771078: Client SubscriberClient already connected, closing old connection.
+1733771078: New client connected from 172.18.0.1:35020 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771079: New connection from 172.18.0.1:35024 on port 1883.
+1733771079: Client SubscriberClient already connected, closing old connection.
+1733771079: New client connected from 172.18.0.1:35024 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771079: New connection from 172.18.0.1:35034 on port 1883.
+1733771079: New client connected from 172.18.0.1:35034 as CarrierClient (p2, c1, k60, u'ahmed').
+1733771080: New connection from 172.18.0.1:35050 on port 1883.
+1733771080: Client SubscriberClient already connected, closing old connection.
+1733771080: New client connected from 172.18.0.1:35050 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771081: New connection from 172.18.0.1:35056 on port 1883.
+1733771081: Client SubscriberClient already connected, closing old connection.
+1733771081: New client connected from 172.18.0.1:35056 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771082: New connection from 172.18.0.1:35068 on port 1883.
+1733771082: Client SubscriberClient already connected, closing old connection.
+1733771082: New client connected from 172.18.0.1:35068 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771083: New connection from 172.18.0.1:35084 on port 1883.
+1733771083: Client SubscriberClient already connected, closing old connection.
+1733771083: New client connected from 172.18.0.1:35084 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771084: New connection from 172.18.0.1:50170 on port 1883.
+1733771084: Client SubscriberClient already connected, closing old connection.
+1733771084: New client connected from 172.18.0.1:50170 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771085: New connection from 172.18.0.1:50180 on port 1883.
+1733771085: New client connected from 172.18.0.1:50180 as PublisherClient (p2, c1, k60, u'ahmed').
+1733771085: New connection from 172.18.0.1:50192 on port 1883.
+1733771085: Client SubscriberClient already connected, closing old connection.
+1733771085: New client connected from 172.18.0.1:50192 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771105: Client PublisherClient closed its connection.
+1733771147: Client CarrierClient closed its connection.
+1733771158: New connection from 172.18.0.1:37550 on port 1883.
+1733771158: Client SubscriberClient already connected, closing old connection.
+1733771158: New client connected from 172.18.0.1:37550 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771159: New connection from 172.18.0.1:37566 on port 1883.
+1733771159: Client SubscriberClient already connected, closing old connection.
+1733771159: New client connected from 172.18.0.1:37566 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771160: New connection from 172.18.0.1:37580 on port 1883.
+1733771160: Client SubscriberClient already connected, closing old connection.
+1733771160: New client connected from 172.18.0.1:37580 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771161: New connection from 172.18.0.1:37586 on port 1883.
+1733771161: Client SubscriberClient already connected, closing old connection.
+1733771161: New client connected from 172.18.0.1:37586 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771161: New connection from 172.18.0.1:37596 on port 1883.
+1733771161: New client connected from 172.18.0.1:37596 as CarrierClient (p2, c1, k60, u'ahmed').
+1733771162: New connection from 172.18.0.1:37608 on port 1883.
+1733771162: Client SubscriberClient already connected, closing old connection.
+1733771162: New client connected from 172.18.0.1:37608 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771163: New connection from 172.18.0.1:37610 on port 1883.
+1733771163: Client SubscriberClient already connected, closing old connection.
+1733771163: New client connected from 172.18.0.1:37610 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771164: New connection from 172.18.0.1:50426 on port 1883.
+1733771164: Client SubscriberClient already connected, closing old connection.
+1733771164: New client connected from 172.18.0.1:50426 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771165: New connection from 172.18.0.1:50432 on port 1883.
+1733771165: Client SubscriberClient already connected, closing old connection.
+1733771165: New client connected from 172.18.0.1:50432 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771166: New connection from 172.18.0.1:50448 on port 1883.
+1733771166: Client SubscriberClient already connected, closing old connection.
+1733771166: New client connected from 172.18.0.1:50448 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771167: New connection from 172.18.0.1:50454 on port 1883.
+1733771167: New client connected from 172.18.0.1:50454 as PublisherClient (p2, c1, k60, u'ahmed').
+1733771168: New connection from 172.18.0.1:50458 on port 1883.
+1733771168: Client SubscriberClient already connected, closing old connection.
+1733771168: New client connected from 172.18.0.1:50458 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771176: New connection from 172.18.0.1:44916 on port 1883.
+1733771176: New client connected from 172.18.0.1:44916 as Client1 (p2, c1, k60, u'ahmed').
+1733771187: Client PublisherClient closed its connection.
+1733771196: Client Client1 closed its connection.
+1733771221: Client CarrierClient closed its connection.
+1733771226: New connection from 172.18.0.1:33856 on port 1883.
+1733771226: New client connected from 172.18.0.1:33856 as CarrierClient (p2, c1, k60, u'ahmed').
+1733771230: New connection from 172.18.0.1:33862 on port 1883.
+1733771230: Client SubscriberClient already connected, closing old connection.
+1733771230: New client connected from 172.18.0.1:33862 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771231: New connection from 172.18.0.1:33874 on port 1883.
+1733771231: Client SubscriberClient already connected, closing old connection.
+1733771231: New client connected from 172.18.0.1:33874 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771232: New connection from 172.18.0.1:33878 on port 1883.
+1733771232: Client SubscriberClient already connected, closing old connection.
+1733771232: New client connected from 172.18.0.1:33878 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771233: New connection from 172.18.0.1:33886 on port 1883.
+1733771233: Client SubscriberClient already connected, closing old connection.
+1733771233: New client connected from 172.18.0.1:33886 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771234: New connection from 172.18.0.1:41036 on port 1883.
+1733771235: Client SubscriberClient already connected, closing old connection.
+1733771235: New client connected from 172.18.0.1:41036 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771235: New connection from 172.18.0.1:41052 on port 1883.
+1733771235: New client connected from 172.18.0.1:41052 as PublisherClient (p2, c1, k60, u'ahmed').
+1733771236: New connection from 172.18.0.1:41062 on port 1883.
+1733771236: Client SubscriberClient already connected, closing old connection.
+1733771236: New client connected from 172.18.0.1:41062 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771237: New connection from 172.18.0.1:41072 on port 1883.
+1733771237: Client SubscriberClient already connected, closing old connection.
+1733771237: New client connected from 172.18.0.1:41072 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771237: New connection from 172.18.0.1:41076 on port 1883.
+1733771237: New client connected from 172.18.0.1:41076 as Client1 (p2, c1, k60, u'ahmed').
+1733771238: New connection from 172.18.0.1:41080 on port 1883.
+1733771238: Client SubscriberClient already connected, closing old connection.
+1733771238: New client connected from 172.18.0.1:41080 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733771256: Client PublisherClient closed its connection.
+1733771256: Client Client1 closed its connection.
+1733771311: New connection from 172.18.0.1:56232 on port 1883.
+1733771311: New client connected from 172.18.0.1:56232 as Client1 (p2, c1, k60, u'ahmed').
+1733771331: Client Client1 closed its connection.
+1733771332: Client CarrierClient has exceeded timeout, disconnecting.
+1733772331: New connection from 172.18.0.1:52500 on port 1883.
+1733772331: New client connected from 172.18.0.1:52500 as CarrierClient (p2, c1, k60, u'ahmed').
+1733772356: New connection from 172.18.0.1:60296 on port 1883.
+1733772356: New client connected from 172.18.0.1:60296 as PublisherClient (p2, c1, k60, u'ahmed').
+1733772376: Client PublisherClient closed its connection.
+1733772394: New connection from 172.18.0.1:33932 on port 1883.
+1733772394: Client SubscriberClient already connected, closing old connection.
+1733772394: New client connected from 172.18.0.1:33932 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772395: New connection from 172.18.0.1:42646 on port 1883.
+1733772395: Client SubscriberClient already connected, closing old connection.
+1733772395: New client connected from 172.18.0.1:42646 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772396: New connection from 172.18.0.1:42662 on port 1883.
+1733772396: Client SubscriberClient already connected, closing old connection.
+1733772396: New client connected from 172.18.0.1:42662 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772397: New connection from 172.18.0.1:42670 on port 1883.
+1733772397: Client SubscriberClient already connected, closing old connection.
+1733772397: New client connected from 172.18.0.1:42670 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772398: New connection from 172.18.0.1:42678 on port 1883.
+1733772398: Client SubscriberClient already connected, closing old connection.
+1733772398: New client connected from 172.18.0.1:42678 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772399: New connection from 172.18.0.1:42684 on port 1883.
+1733772399: Client SubscriberClient already connected, closing old connection.
+1733772399: New client connected from 172.18.0.1:42684 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772400: New connection from 172.18.0.1:42698 on port 1883.
+1733772400: Client SubscriberClient already connected, closing old connection.
+1733772400: New client connected from 172.18.0.1:42698 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772401: New connection from 172.18.0.1:42706 on port 1883.
+1733772401: Client SubscriberClient already connected, closing old connection.
+1733772401: New client connected from 172.18.0.1:42706 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772402: New connection from 172.18.0.1:42720 on port 1883.
+1733772402: Client SubscriberClient already connected, closing old connection.
+1733772402: New client connected from 172.18.0.1:42720 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772403: New connection from 172.18.0.1:42734 on port 1883.
+1733772403: Client SubscriberClient already connected, closing old connection.
+1733772403: New client connected from 172.18.0.1:42734 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772404: New connection from 172.18.0.1:59714 on port 1883.
+1733772404: Client SubscriberClient already connected, closing old connection.
+1733772404: New client connected from 172.18.0.1:59714 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772405: New connection from 172.18.0.1:59728 on port 1883.
+1733772405: Client SubscriberClient already connected, closing old connection.
+1733772405: New client connected from 172.18.0.1:59728 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772406: New connection from 172.18.0.1:59730 on port 1883.
+1733772406: Client SubscriberClient already connected, closing old connection.
+1733772406: New client connected from 172.18.0.1:59730 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772407: New connection from 172.18.0.1:59734 on port 1883.
+1733772407: Client SubscriberClient already connected, closing old connection.
+1733772407: New client connected from 172.18.0.1:59734 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772408: New connection from 172.18.0.1:59742 on port 1883.
+1733772408: Client SubscriberClient already connected, closing old connection.
+1733772408: New client connected from 172.18.0.1:59742 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772409: New connection from 172.18.0.1:59744 on port 1883.
+1733772409: Client SubscriberClient already connected, closing old connection.
+1733772409: New client connected from 172.18.0.1:59744 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772410: New connection from 172.18.0.1:59750 on port 1883.
+1733772410: New client connected from 172.18.0.1:59750 as PublisherClient (p2, c1, k60, u'ahmed').
+1733772410: New connection from 172.18.0.1:59758 on port 1883.
+1733772410: Client SubscriberClient already connected, closing old connection.
+1733772410: New client connected from 172.18.0.1:59758 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772411: New connection from 172.18.0.1:59764 on port 1883.
+1733772411: Client SubscriberClient already connected, closing old connection.
+1733772411: New client connected from 172.18.0.1:59764 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772412: New connection from 172.18.0.1:59774 on port 1883.
+1733772412: Client SubscriberClient already connected, closing old connection.
+1733772412: New client connected from 172.18.0.1:59774 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772413: New connection from 172.18.0.1:59782 on port 1883.
+1733772413: Client SubscriberClient already connected, closing old connection.
+1733772413: New client connected from 172.18.0.1:59782 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772414: New connection from 172.18.0.1:43812 on port 1883.
+1733772414: Client SubscriberClient already connected, closing old connection.
+1733772414: New client connected from 172.18.0.1:43812 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772415: New connection from 172.18.0.1:43824 on port 1883.
+1733772415: Client SubscriberClient already connected, closing old connection.
+1733772415: New client connected from 172.18.0.1:43824 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733772430: Client PublisherClient closed its connection.
+1733772501: Client CarrierClient closed its connection.
+1733772505: New connection from 172.18.0.1:54774 on port 1883.
+1733772505: New client connected from 172.18.0.1:54774 as CarrierClient (p2, c1, k60, u'ahmed').
+1733772509: New connection from 172.18.0.1:54776 on port 1883.
+1733772509: New client connected from 172.18.0.1:54776 as PublisherClient (p2, c1, k60, u'ahmed').
+1733772528: Client PublisherClient closed its connection.
+1733772544: Client CarrierClient closed its connection.
+1733772547: New connection from 172.18.0.1:43818 on port 1883.
+1733772547: New client connected from 172.18.0.1:43818 as CarrierClient (p2, c1, k60, u'ahmed').
+1733772553: New connection from 172.18.0.1:43826 on port 1883.
+1733772553: New client connected from 172.18.0.1:43826 as PublisherClient (p2, c1, k60, u'ahmed').
+1733772574: Client PublisherClient closed its connection.
+1733772595: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1733772741: Client CarrierClient closed its connection.
+1733772742: New connection from 172.18.0.1:35580 on port 1883.
+1733772742: New client connected from 172.18.0.1:35580 as CarrierClient (p2, c1, k60, u'ahmed').
+1733772748: New connection from 172.18.0.1:47038 on port 1883.
+1733772748: New client connected from 172.18.0.1:47038 as PublisherClient (p2, c1, k60, u'ahmed').
+1733772768: Client PublisherClient closed its connection.
+1733773007: New connection from 172.18.0.1:41516 on port 1883.
+1733773007: New client connected from 172.18.0.1:41516 as PublisherClient (p2, c1, k60, u'ahmed').
+1733773026: Client PublisherClient closed its connection.
+1733773174: New connection from 172.18.0.1:52808 on port 1883.
+1733773174: New client connected from 172.18.0.1:52808 as PublisherClient (p2, c1, k60, u'ahmed').
+1733773195: Client PublisherClient closed its connection.
+1733773361: New connection from 172.18.0.1:37054 on port 1883.
+1733773361: New client connected from 172.18.0.1:37054 as PublisherClient (p2, c1, k60, u'ahmed').
+1733773381: Client PublisherClient closed its connection.
+1733773402: New connection from 172.18.0.1:40412 on port 1883.
+1733773402: New client connected from 172.18.0.1:40412 as PublisherClient (p2, c1, k60, u'ahmed').
+1733773423: Client PublisherClient closed its connection.
+1733773434: New connection from 172.18.0.1:43850 on port 1883.
+1733773434: Client CarrierClient already connected, closing old connection.
+1733773434: New client connected from 172.18.0.1:43850 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773435: New connection from 172.18.0.1:44832 on port 1883.
+1733773435: Client CarrierClient already connected, closing old connection.
+1733773435: New client connected from 172.18.0.1:44832 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773436: New connection from 172.18.0.1:44844 on port 1883.
+1733773436: Client CarrierClient already connected, closing old connection.
+1733773436: New client connected from 172.18.0.1:44844 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773437: Client SubscriberClient closed its connection.
+1733773437: New connection from 172.18.0.1:44858 on port 1883.
+1733773437: Client CarrierClient already connected, closing old connection.
+1733773437: New client connected from 172.18.0.1:44858 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773438: New connection from 172.18.0.1:44872 on port 1883.
+1733773438: Client CarrierClient already connected, closing old connection.
+1733773438: New client connected from 172.18.0.1:44872 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773438: New connection from 172.18.0.1:44878 on port 1883.
+1733773438: New client connected from 172.18.0.1:44878 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773439: New connection from 172.18.0.1:44894 on port 1883.
+1733773439: Client CarrierClient already connected, closing old connection.
+1733773439: New client connected from 172.18.0.1:44894 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773440: New connection from 172.18.0.1:44898 on port 1883.
+1733773440: Client CarrierClient already connected, closing old connection.
+1733773440: New client connected from 172.18.0.1:44898 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773441: New connection from 172.18.0.1:44900 on port 1883.
+1733773441: Client CarrierClient already connected, closing old connection.
+1733773441: New client connected from 172.18.0.1:44900 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773442: New connection from 172.18.0.1:44914 on port 1883.
+1733773442: Client CarrierClient already connected, closing old connection.
+1733773442: New client connected from 172.18.0.1:44914 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773443: New connection from 172.18.0.1:44922 on port 1883.
+1733773443: Client CarrierClient already connected, closing old connection.
+1733773443: New client connected from 172.18.0.1:44922 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773443: New connection from 172.18.0.1:44932 on port 1883.
+1733773443: New client connected from 172.18.0.1:44932 as Client1 (p2, c1, k60, u'ahmed').
+1733773444: New connection from 172.18.0.1:38940 on port 1883.
+1733773444: Client CarrierClient already connected, closing old connection.
+1733773444: New client connected from 172.18.0.1:38940 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773445: New connection from 172.18.0.1:38956 on port 1883.
+1733773445: Client CarrierClient already connected, closing old connection.
+1733773445: New client connected from 172.18.0.1:38956 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773446: New connection from 172.18.0.1:38970 on port 1883.
+1733773446: Client CarrierClient already connected, closing old connection.
+1733773446: New client connected from 172.18.0.1:38970 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773447: New connection from 172.18.0.1:38972 on port 1883.
+1733773447: Client CarrierClient already connected, closing old connection.
+1733773447: New client connected from 172.18.0.1:38972 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773448: New connection from 172.18.0.1:38978 on port 1883.
+1733773448: Client CarrierClient already connected, closing old connection.
+1733773448: New client connected from 172.18.0.1:38978 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773462: Client Client1 closed its connection.
+1733773499: New connection from 172.18.0.1:48508 on port 1883.
+1733773499: Client SubscriberClient already connected, closing old connection.
+1733773499: New client connected from 172.18.0.1:48508 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773500: New connection from 172.18.0.1:48512 on port 1883.
+1733773500: Client SubscriberClient already connected, closing old connection.
+1733773500: New client connected from 172.18.0.1:48512 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773501: New connection from 172.18.0.1:48528 on port 1883.
+1733773501: Client SubscriberClient already connected, closing old connection.
+1733773501: New client connected from 172.18.0.1:48528 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773502: New connection from 172.18.0.1:48544 on port 1883.
+1733773502: Client SubscriberClient already connected, closing old connection.
+1733773502: New client connected from 172.18.0.1:48544 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773503: New connection from 172.18.0.1:48552 on port 1883.
+1733773503: Client CarrierClient already connected, closing old connection.
+1733773503: New client connected from 172.18.0.1:48552 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773503: New connection from 172.18.0.1:48556 on port 1883.
+1733773503: Client SubscriberClient already connected, closing old connection.
+1733773503: New client connected from 172.18.0.1:48556 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773504: New connection from 172.18.0.1:48562 on port 1883.
+1733773504: Client CarrierClient already connected, closing old connection.
+1733773504: New client connected from 172.18.0.1:48562 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773504: New connection from 172.18.0.1:39760 on port 1883.
+1733773504: Client SubscriberClient already connected, closing old connection.
+1733773504: New client connected from 172.18.0.1:39760 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773505: New connection from 172.18.0.1:39776 on port 1883.
+1733773505: Client CarrierClient already connected, closing old connection.
+1733773505: New client connected from 172.18.0.1:39776 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773505: New connection from 172.18.0.1:39792 on port 1883.
+1733773505: Client SubscriberClient already connected, closing old connection.
+1733773505: New client connected from 172.18.0.1:39792 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773506: New connection from 172.18.0.1:39806 on port 1883.
+1733773506: Client CarrierClient already connected, closing old connection.
+1733773506: New client connected from 172.18.0.1:39806 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773506: New connection from 172.18.0.1:39810 on port 1883.
+1733773506: Client SubscriberClient already connected, closing old connection.
+1733773506: New client connected from 172.18.0.1:39810 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773507: New connection from 172.18.0.1:39818 on port 1883.
+1733773507: Client CarrierClient already connected, closing old connection.
+1733773507: New client connected from 172.18.0.1:39818 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773507: New connection from 172.18.0.1:39824 on port 1883.
+1733773507: Client SubscriberClient already connected, closing old connection.
+1733773507: New client connected from 172.18.0.1:39824 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773508: New connection from 172.18.0.1:39826 on port 1883.
+1733773508: Client CarrierClient already connected, closing old connection.
+1733773508: New client connected from 172.18.0.1:39826 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773508: New connection from 172.18.0.1:39836 on port 1883.
+1733773508: Client SubscriberClient already connected, closing old connection.
+1733773508: New client connected from 172.18.0.1:39836 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773509: New connection from 172.18.0.1:39838 on port 1883.
+1733773509: Client CarrierClient already connected, closing old connection.
+1733773509: New client connected from 172.18.0.1:39838 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773509: New connection from 172.18.0.1:39842 on port 1883.
+1733773509: Client SubscriberClient already connected, closing old connection.
+1733773509: New client connected from 172.18.0.1:39842 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773510: New connection from 172.18.0.1:39846 on port 1883.
+1733773510: Client CarrierClient already connected, closing old connection.
+1733773510: New client connected from 172.18.0.1:39846 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773510: New connection from 172.18.0.1:39848 on port 1883.
+1733773510: Client SubscriberClient already connected, closing old connection.
+1733773510: New client connected from 172.18.0.1:39848 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773511: New connection from 172.18.0.1:39858 on port 1883.
+1733773511: Client CarrierClient already connected, closing old connection.
+1733773511: New client connected from 172.18.0.1:39858 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773511: New connection from 172.18.0.1:39874 on port 1883.
+1733773511: Client SubscriberClient already connected, closing old connection.
+1733773511: New client connected from 172.18.0.1:39874 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773512: New connection from 172.18.0.1:39890 on port 1883.
+1733773512: Client CarrierClient already connected, closing old connection.
+1733773512: New client connected from 172.18.0.1:39890 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773512: New connection from 172.18.0.1:39896 on port 1883.
+1733773512: Client SubscriberClient already connected, closing old connection.
+1733773512: New client connected from 172.18.0.1:39896 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773513: New connection from 172.18.0.1:39904 on port 1883.
+1733773513: Client CarrierClient already connected, closing old connection.
+1733773513: New client connected from 172.18.0.1:39904 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773513: New connection from 172.18.0.1:39908 on port 1883.
+1733773513: Client SubscriberClient already connected, closing old connection.
+1733773513: New client connected from 172.18.0.1:39908 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773514: New connection from 172.18.0.1:55044 on port 1883.
+1733773514: Client CarrierClient already connected, closing old connection.
+1733773514: New client connected from 172.18.0.1:55044 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773515: New connection from 172.18.0.1:55050 on port 1883.
+1733773515: Client SubscriberClient already connected, closing old connection.
+1733773515: New client connected from 172.18.0.1:55050 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773515: New connection from 172.18.0.1:55062 on port 1883.
+1733773515: Client CarrierClient already connected, closing old connection.
+1733773515: New client connected from 172.18.0.1:55062 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773516: New connection from 172.18.0.1:55078 on port 1883.
+1733773516: Client SubscriberClient already connected, closing old connection.
+1733773516: New client connected from 172.18.0.1:55078 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773516: New connection from 172.18.0.1:55088 on port 1883.
+1733773516: Client CarrierClient already connected, closing old connection.
+1733773516: New client connected from 172.18.0.1:55088 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773517: New connection from 172.18.0.1:55096 on port 1883.
+1733773517: Client SubscriberClient already connected, closing old connection.
+1733773517: New client connected from 172.18.0.1:55096 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773517: New connection from 172.18.0.1:55098 on port 1883.
+1733773517: Client CarrierClient already connected, closing old connection.
+1733773517: New client connected from 172.18.0.1:55098 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773518: New connection from 172.18.0.1:55106 on port 1883.
+1733773518: Client SubscriberClient already connected, closing old connection.
+1733773518: New client connected from 172.18.0.1:55106 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773518: New connection from 172.18.0.1:55114 on port 1883.
+1733773518: Client CarrierClient already connected, closing old connection.
+1733773518: New client connected from 172.18.0.1:55114 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773519: New connection from 172.18.0.1:55130 on port 1883.
+1733773519: Client SubscriberClient already connected, closing old connection.
+1733773519: New client connected from 172.18.0.1:55130 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773519: New connection from 172.18.0.1:55144 on port 1883.
+1733773519: Client CarrierClient already connected, closing old connection.
+1733773519: New client connected from 172.18.0.1:55144 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773520: New connection from 172.18.0.1:55154 on port 1883.
+1733773520: Client SubscriberClient already connected, closing old connection.
+1733773520: New client connected from 172.18.0.1:55154 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773520: New connection from 172.18.0.1:55168 on port 1883.
+1733773520: Client CarrierClient already connected, closing old connection.
+1733773520: New client connected from 172.18.0.1:55168 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773521: New connection from 172.18.0.1:55184 on port 1883.
+1733773521: Client SubscriberClient already connected, closing old connection.
+1733773521: New client connected from 172.18.0.1:55184 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773521: New connection from 172.18.0.1:55190 on port 1883.
+1733773521: Client CarrierClient already connected, closing old connection.
+1733773521: New client connected from 172.18.0.1:55190 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773522: New connection from 172.18.0.1:55198 on port 1883.
+1733773522: Client SubscriberClient already connected, closing old connection.
+1733773522: New client connected from 172.18.0.1:55198 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773522: New connection from 172.18.0.1:55212 on port 1883.
+1733773522: Client CarrierClient already connected, closing old connection.
+1733773522: New client connected from 172.18.0.1:55212 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773523: New connection from 172.18.0.1:55226 on port 1883.
+1733773523: Client SubscriberClient already connected, closing old connection.
+1733773523: New client connected from 172.18.0.1:55226 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773523: New connection from 172.18.0.1:55232 on port 1883.
+1733773523: Client CarrierClient already connected, closing old connection.
+1733773523: New client connected from 172.18.0.1:55232 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773524: New connection from 172.18.0.1:48674 on port 1883.
+1733773524: Client SubscriberClient already connected, closing old connection.
+1733773524: New client connected from 172.18.0.1:48674 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773524: New connection from 172.18.0.1:48686 on port 1883.
+1733773524: Client CarrierClient already connected, closing old connection.
+1733773524: New client connected from 172.18.0.1:48686 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773525: New connection from 172.18.0.1:48696 on port 1883.
+1733773525: Client SubscriberClient already connected, closing old connection.
+1733773525: New client connected from 172.18.0.1:48696 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773526: New connection from 172.18.0.1:48708 on port 1883.
+1733773526: Client CarrierClient already connected, closing old connection.
+1733773526: New client connected from 172.18.0.1:48708 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773526: New connection from 172.18.0.1:48720 on port 1883.
+1733773526: Client SubscriberClient already connected, closing old connection.
+1733773526: New client connected from 172.18.0.1:48720 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773527: New connection from 172.18.0.1:48726 on port 1883.
+1733773527: Client CarrierClient already connected, closing old connection.
+1733773527: New client connected from 172.18.0.1:48726 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773527: New connection from 172.18.0.1:48742 on port 1883.
+1733773527: Client SubscriberClient already connected, closing old connection.
+1733773527: New client connected from 172.18.0.1:48742 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773528: New connection from 172.18.0.1:48748 on port 1883.
+1733773528: Client CarrierClient already connected, closing old connection.
+1733773528: New client connected from 172.18.0.1:48748 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773528: New connection from 172.18.0.1:48752 on port 1883.
+1733773528: Client SubscriberClient already connected, closing old connection.
+1733773528: New client connected from 172.18.0.1:48752 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773529: New connection from 172.18.0.1:48758 on port 1883.
+1733773529: Client CarrierClient already connected, closing old connection.
+1733773529: New client connected from 172.18.0.1:48758 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773529: New connection from 172.18.0.1:48762 on port 1883.
+1733773529: Client SubscriberClient already connected, closing old connection.
+1733773529: New client connected from 172.18.0.1:48762 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773530: New connection from 172.18.0.1:48768 on port 1883.
+1733773530: Client CarrierClient already connected, closing old connection.
+1733773530: New client connected from 172.18.0.1:48768 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773530: New connection from 172.18.0.1:48770 on port 1883.
+1733773530: Client SubscriberClient already connected, closing old connection.
+1733773530: New client connected from 172.18.0.1:48770 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773531: New connection from 172.18.0.1:48780 on port 1883.
+1733773531: Client CarrierClient already connected, closing old connection.
+1733773531: New client connected from 172.18.0.1:48780 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773531: New connection from 172.18.0.1:48782 on port 1883.
+1733773531: Client SubscriberClient already connected, closing old connection.
+1733773531: New client connected from 172.18.0.1:48782 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773532: New connection from 172.18.0.1:48790 on port 1883.
+1733773532: Client CarrierClient already connected, closing old connection.
+1733773532: New client connected from 172.18.0.1:48790 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773532: New connection from 172.18.0.1:48804 on port 1883.
+1733773532: Client SubscriberClient already connected, closing old connection.
+1733773532: New client connected from 172.18.0.1:48804 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773533: New connection from 172.18.0.1:48812 on port 1883.
+1733773533: Client CarrierClient already connected, closing old connection.
+1733773533: New client connected from 172.18.0.1:48812 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773533: New connection from 172.18.0.1:48814 on port 1883.
+1733773533: Client SubscriberClient already connected, closing old connection.
+1733773533: New client connected from 172.18.0.1:48814 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773534: New connection from 172.18.0.1:48820 on port 1883.
+1733773534: Client CarrierClient already connected, closing old connection.
+1733773534: New client connected from 172.18.0.1:48820 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773534: New connection from 172.18.0.1:49648 on port 1883.
+1733773534: Client SubscriberClient already connected, closing old connection.
+1733773534: New client connected from 172.18.0.1:49648 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773535: New connection from 172.18.0.1:49662 on port 1883.
+1733773535: Client CarrierClient already connected, closing old connection.
+1733773535: New client connected from 172.18.0.1:49662 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773535: New connection from 172.18.0.1:49668 on port 1883.
+1733773535: Client SubscriberClient already connected, closing old connection.
+1733773535: New client connected from 172.18.0.1:49668 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773536: New connection from 172.18.0.1:49672 on port 1883.
+1733773536: Client CarrierClient already connected, closing old connection.
+1733773536: New client connected from 172.18.0.1:49672 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773536: New connection from 172.18.0.1:49676 on port 1883.
+1733773536: Client SubscriberClient already connected, closing old connection.
+1733773536: New client connected from 172.18.0.1:49676 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773537: New connection from 172.18.0.1:49678 on port 1883.
+1733773537: Client CarrierClient already connected, closing old connection.
+1733773537: New client connected from 172.18.0.1:49678 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773538: New connection from 172.18.0.1:49694 on port 1883.
+1733773538: Client SubscriberClient already connected, closing old connection.
+1733773538: New client connected from 172.18.0.1:49694 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773538: New connection from 172.18.0.1:49700 on port 1883.
+1733773538: Client CarrierClient already connected, closing old connection.
+1733773538: New client connected from 172.18.0.1:49700 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773539: New connection from 172.18.0.1:49708 on port 1883.
+1733773539: Client SubscriberClient already connected, closing old connection.
+1733773539: New client connected from 172.18.0.1:49708 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773539: New connection from 172.18.0.1:49712 on port 1883.
+1733773539: Client CarrierClient already connected, closing old connection.
+1733773539: New client connected from 172.18.0.1:49712 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773540: New connection from 172.18.0.1:49716 on port 1883.
+1733773540: Client SubscriberClient already connected, closing old connection.
+1733773540: New client connected from 172.18.0.1:49716 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773540: New connection from 172.18.0.1:49730 on port 1883.
+1733773540: Client CarrierClient already connected, closing old connection.
+1733773540: New client connected from 172.18.0.1:49730 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773541: New connection from 172.18.0.1:49736 on port 1883.
+1733773541: Client SubscriberClient already connected, closing old connection.
+1733773541: New client connected from 172.18.0.1:49736 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773541: New connection from 172.18.0.1:49746 on port 1883.
+1733773541: Client CarrierClient already connected, closing old connection.
+1733773541: New client connected from 172.18.0.1:49746 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773542: New connection from 172.18.0.1:49758 on port 1883.
+1733773542: Client SubscriberClient already connected, closing old connection.
+1733773542: New client connected from 172.18.0.1:49758 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773542: New connection from 172.18.0.1:49766 on port 1883.
+1733773542: Client CarrierClient already connected, closing old connection.
+1733773542: New client connected from 172.18.0.1:49766 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773543: New connection from 172.18.0.1:49776 on port 1883.
+1733773543: Client SubscriberClient already connected, closing old connection.
+1733773543: New client connected from 172.18.0.1:49776 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773543: New connection from 172.18.0.1:49792 on port 1883.
+1733773543: Client CarrierClient already connected, closing old connection.
+1733773543: New client connected from 172.18.0.1:49792 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773544: New connection from 172.18.0.1:57070 on port 1883.
+1733773544: Client SubscriberClient already connected, closing old connection.
+1733773544: New client connected from 172.18.0.1:57070 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773544: New connection from 172.18.0.1:57086 on port 1883.
+1733773544: Client CarrierClient already connected, closing old connection.
+1733773544: New client connected from 172.18.0.1:57086 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773545: New connection from 172.18.0.1:57090 on port 1883.
+1733773545: Client SubscriberClient already connected, closing old connection.
+1733773545: New client connected from 172.18.0.1:57090 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773545: New connection from 172.18.0.1:57100 on port 1883.
+1733773545: Client CarrierClient already connected, closing old connection.
+1733773545: New client connected from 172.18.0.1:57100 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773546: New connection from 172.18.0.1:57116 on port 1883.
+1733773546: Client SubscriberClient already connected, closing old connection.
+1733773546: New client connected from 172.18.0.1:57116 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773546: New connection from 172.18.0.1:57124 on port 1883.
+1733773546: Client CarrierClient already connected, closing old connection.
+1733773546: New client connected from 172.18.0.1:57124 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773547: New connection from 172.18.0.1:57128 on port 1883.
+1733773547: Client SubscriberClient already connected, closing old connection.
+1733773547: New client connected from 172.18.0.1:57128 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773547: New connection from 172.18.0.1:57136 on port 1883.
+1733773547: Client CarrierClient already connected, closing old connection.
+1733773547: New client connected from 172.18.0.1:57136 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773548: New connection from 172.18.0.1:57140 on port 1883.
+1733773548: Client SubscriberClient already connected, closing old connection.
+1733773548: New client connected from 172.18.0.1:57140 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773548: New connection from 172.18.0.1:57152 on port 1883.
+1733773548: Client CarrierClient already connected, closing old connection.
+1733773548: New client connected from 172.18.0.1:57152 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773549: New connection from 172.18.0.1:57166 on port 1883.
+1733773549: Client SubscriberClient already connected, closing old connection.
+1733773549: New client connected from 172.18.0.1:57166 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773549: New connection from 172.18.0.1:57170 on port 1883.
+1733773549: Client CarrierClient already connected, closing old connection.
+1733773549: New client connected from 172.18.0.1:57170 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773550: New connection from 172.18.0.1:57182 on port 1883.
+1733773550: Client SubscriberClient already connected, closing old connection.
+1733773550: New client connected from 172.18.0.1:57182 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773551: New connection from 172.18.0.1:57196 on port 1883.
+1733773551: Client CarrierClient already connected, closing old connection.
+1733773551: New client connected from 172.18.0.1:57196 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773551: New connection from 172.18.0.1:57202 on port 1883.
+1733773551: Client SubscriberClient already connected, closing old connection.
+1733773551: New client connected from 172.18.0.1:57202 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773552: New connection from 172.18.0.1:57214 on port 1883.
+1733773552: Client CarrierClient already connected, closing old connection.
+1733773552: New client connected from 172.18.0.1:57214 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773552: New connection from 172.18.0.1:57216 on port 1883.
+1733773552: Client SubscriberClient already connected, closing old connection.
+1733773552: New client connected from 172.18.0.1:57216 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773553: New connection from 172.18.0.1:57230 on port 1883.
+1733773553: Client CarrierClient already connected, closing old connection.
+1733773553: New client connected from 172.18.0.1:57230 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773553: New connection from 172.18.0.1:57232 on port 1883.
+1733773553: Client SubscriberClient already connected, closing old connection.
+1733773553: New client connected from 172.18.0.1:57232 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773554: New connection from 172.18.0.1:57242 on port 1883.
+1733773554: Client CarrierClient already connected, closing old connection.
+1733773554: New client connected from 172.18.0.1:57242 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773554: New connection from 172.18.0.1:58588 on port 1883.
+1733773554: Client SubscriberClient already connected, closing old connection.
+1733773554: New client connected from 172.18.0.1:58588 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773555: New connection from 172.18.0.1:58596 on port 1883.
+1733773555: Client CarrierClient already connected, closing old connection.
+1733773555: New client connected from 172.18.0.1:58596 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773555: New connection from 172.18.0.1:58598 on port 1883.
+1733773555: Client SubscriberClient already connected, closing old connection.
+1733773555: New client connected from 172.18.0.1:58598 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773556: New connection from 172.18.0.1:58610 on port 1883.
+1733773556: Client CarrierClient already connected, closing old connection.
+1733773556: New client connected from 172.18.0.1:58610 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773556: New connection from 172.18.0.1:58622 on port 1883.
+1733773556: Client SubscriberClient already connected, closing old connection.
+1733773556: New client connected from 172.18.0.1:58622 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773557: New connection from 172.18.0.1:58628 on port 1883.
+1733773557: Client CarrierClient already connected, closing old connection.
+1733773557: New client connected from 172.18.0.1:58628 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773557: New connection from 172.18.0.1:58644 on port 1883.
+1733773557: Client SubscriberClient already connected, closing old connection.
+1733773557: New client connected from 172.18.0.1:58644 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773558: New connection from 172.18.0.1:58656 on port 1883.
+1733773558: Client CarrierClient already connected, closing old connection.
+1733773558: New client connected from 172.18.0.1:58656 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773558: New connection from 172.18.0.1:58666 on port 1883.
+1733773558: Client SubscriberClient already connected, closing old connection.
+1733773558: New client connected from 172.18.0.1:58666 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773559: New connection from 172.18.0.1:58670 on port 1883.
+1733773559: Client CarrierClient already connected, closing old connection.
+1733773559: New client connected from 172.18.0.1:58670 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773560: New connection from 172.18.0.1:58682 on port 1883.
+1733773560: Client CarrierClient already connected, closing old connection.
+1733773560: New client connected from 172.18.0.1:58682 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773629: New connection from 172.18.0.1:55324 on port 1883.
+1733773629: Client CarrierClient already connected, closing old connection.
+1733773629: New client connected from 172.18.0.1:55324 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773630: New connection from 172.18.0.1:55334 on port 1883.
+1733773630: Client CarrierClient already connected, closing old connection.
+1733773630: New client connected from 172.18.0.1:55334 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773631: New connection from 172.18.0.1:55346 on port 1883.
+1733773631: Client CarrierClient already connected, closing old connection.
+1733773631: New client connected from 172.18.0.1:55346 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773632: New connection from 172.18.0.1:55352 on port 1883.
+1733773632: Client CarrierClient already connected, closing old connection.
+1733773632: New client connected from 172.18.0.1:55352 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773633: New connection from 172.18.0.1:55368 on port 1883.
+1733773633: Client CarrierClient already connected, closing old connection.
+1733773633: New client connected from 172.18.0.1:55368 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773634: New connection from 172.18.0.1:40360 on port 1883.
+1733773634: Client CarrierClient already connected, closing old connection.
+1733773634: New client connected from 172.18.0.1:40360 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773635: New connection from 172.18.0.1:40364 on port 1883.
+1733773635: Client CarrierClient already connected, closing old connection.
+1733773635: New client connected from 172.18.0.1:40364 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773636: New connection from 172.18.0.1:40378 on port 1883.
+1733773636: Client CarrierClient already connected, closing old connection.
+1733773636: New client connected from 172.18.0.1:40378 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773637: New connection from 172.18.0.1:40382 on port 1883.
+1733773637: Client CarrierClient already connected, closing old connection.
+1733773637: New client connected from 172.18.0.1:40382 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773638: New connection from 172.18.0.1:40392 on port 1883.
+1733773638: Client CarrierClient already connected, closing old connection.
+1733773638: New client connected from 172.18.0.1:40392 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773639: New connection from 172.18.0.1:40394 on port 1883.
+1733773639: Client CarrierClient already connected, closing old connection.
+1733773639: New client connected from 172.18.0.1:40394 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773640: New connection from 172.18.0.1:40408 on port 1883.
+1733773640: Client CarrierClient already connected, closing old connection.
+1733773640: New client connected from 172.18.0.1:40408 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773642: New connection from 172.18.0.1:40412 on port 1883.
+1733773642: Client CarrierClient already connected, closing old connection.
+1733773642: New client connected from 172.18.0.1:40412 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773643: New connection from 172.18.0.1:40418 on port 1883.
+1733773643: Client CarrierClient already connected, closing old connection.
+1733773643: New client connected from 172.18.0.1:40418 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773661: New connection from 172.18.0.1:32910 on port 1883.
+1733773661: Client CarrierClient already connected, closing old connection.
+1733773661: New client connected from 172.18.0.1:32910 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773662: New connection from 172.18.0.1:32924 on port 1883.
+1733773662: Client CarrierClient already connected, closing old connection.
+1733773662: New client connected from 172.18.0.1:32924 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773663: New connection from 172.18.0.1:32932 on port 1883.
+1733773663: Client CarrierClient already connected, closing old connection.
+1733773663: New client connected from 172.18.0.1:32932 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773664: New connection from 172.18.0.1:32934 on port 1883.
+1733773664: Client CarrierClient already connected, closing old connection.
+1733773664: New client connected from 172.18.0.1:32934 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773665: New connection from 172.18.0.1:40774 on port 1883.
+1733773665: Client CarrierClient already connected, closing old connection.
+1733773665: New client connected from 172.18.0.1:40774 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773666: New connection from 172.18.0.1:40778 on port 1883.
+1733773666: Client CarrierClient already connected, closing old connection.
+1733773666: New client connected from 172.18.0.1:40778 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773666: New connection from 172.18.0.1:40788 on port 1883.
+1733773666: Client SubscriberClient already connected, closing old connection.
+1733773666: New client connected from 172.18.0.1:40788 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773667: New connection from 172.18.0.1:40794 on port 1883.
+1733773667: Client CarrierClient already connected, closing old connection.
+1733773667: New client connected from 172.18.0.1:40794 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773667: New connection from 172.18.0.1:40806 on port 1883.
+1733773667: Client SubscriberClient already connected, closing old connection.
+1733773667: New client connected from 172.18.0.1:40806 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773668: New connection from 172.18.0.1:40812 on port 1883.
+1733773668: Client CarrierClient already connected, closing old connection.
+1733773668: New client connected from 172.18.0.1:40812 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773668: New connection from 172.18.0.1:40822 on port 1883.
+1733773668: Client SubscriberClient already connected, closing old connection.
+1733773668: New client connected from 172.18.0.1:40822 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773669: New connection from 172.18.0.1:40826 on port 1883.
+1733773669: Client CarrierClient already connected, closing old connection.
+1733773669: New client connected from 172.18.0.1:40826 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773669: New connection from 172.18.0.1:40838 on port 1883.
+1733773669: Client SubscriberClient already connected, closing old connection.
+1733773669: New client connected from 172.18.0.1:40838 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773670: New connection from 172.18.0.1:40854 on port 1883.
+1733773670: Client CarrierClient already connected, closing old connection.
+1733773670: New client connected from 172.18.0.1:40854 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773670: New connection from 172.18.0.1:40864 on port 1883.
+1733773670: Client SubscriberClient already connected, closing old connection.
+1733773670: New client connected from 172.18.0.1:40864 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773671: New connection from 172.18.0.1:40870 on port 1883.
+1733773671: Client CarrierClient already connected, closing old connection.
+1733773671: New client connected from 172.18.0.1:40870 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773671: New connection from 172.18.0.1:40884 on port 1883.
+1733773671: Client SubscriberClient already connected, closing old connection.
+1733773671: New client connected from 172.18.0.1:40884 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773672: New connection from 172.18.0.1:40898 on port 1883.
+1733773672: Client CarrierClient already connected, closing old connection.
+1733773672: New client connected from 172.18.0.1:40898 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773672: New connection from 172.18.0.1:40900 on port 1883.
+1733773672: Client SubscriberClient already connected, closing old connection.
+1733773672: New client connected from 172.18.0.1:40900 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773673: New connection from 172.18.0.1:40904 on port 1883.
+1733773673: Client CarrierClient already connected, closing old connection.
+1733773673: New client connected from 172.18.0.1:40904 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773673: New connection from 172.18.0.1:40910 on port 1883.
+1733773673: Client SubscriberClient already connected, closing old connection.
+1733773673: New client connected from 172.18.0.1:40910 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773674: New connection from 172.18.0.1:43674 on port 1883.
+1733773674: Client CarrierClient already connected, closing old connection.
+1733773674: New client connected from 172.18.0.1:43674 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773674: New connection from 172.18.0.1:43680 on port 1883.
+1733773674: Client SubscriberClient already connected, closing old connection.
+1733773674: New client connected from 172.18.0.1:43680 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773675: New connection from 172.18.0.1:43682 on port 1883.
+1733773675: Client CarrierClient already connected, closing old connection.
+1733773675: New client connected from 172.18.0.1:43682 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773675: New connection from 172.18.0.1:43696 on port 1883.
+1733773675: Client SubscriberClient already connected, closing old connection.
+1733773675: New client connected from 172.18.0.1:43696 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773676: New connection from 172.18.0.1:43712 on port 1883.
+1733773676: Client CarrierClient already connected, closing old connection.
+1733773676: New client connected from 172.18.0.1:43712 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773676: New connection from 172.18.0.1:43728 on port 1883.
+1733773676: Client SubscriberClient already connected, closing old connection.
+1733773676: New client connected from 172.18.0.1:43728 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773677: New connection from 172.18.0.1:43740 on port 1883.
+1733773677: Client CarrierClient already connected, closing old connection.
+1733773677: New client connected from 172.18.0.1:43740 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773677: New connection from 172.18.0.1:43752 on port 1883.
+1733773677: Client SubscriberClient already connected, closing old connection.
+1733773677: New client connected from 172.18.0.1:43752 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773678: New connection from 172.18.0.1:43762 on port 1883.
+1733773678: Client CarrierClient already connected, closing old connection.
+1733773678: New client connected from 172.18.0.1:43762 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773679: New connection from 172.18.0.1:43776 on port 1883.
+1733773679: Client SubscriberClient already connected, closing old connection.
+1733773679: New client connected from 172.18.0.1:43776 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773679: New connection from 172.18.0.1:43784 on port 1883.
+1733773679: Client CarrierClient already connected, closing old connection.
+1733773679: New client connected from 172.18.0.1:43784 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773680: New connection from 172.18.0.1:43796 on port 1883.
+1733773680: Client SubscriberClient already connected, closing old connection.
+1733773680: New client connected from 172.18.0.1:43796 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773680: New connection from 172.18.0.1:43798 on port 1883.
+1733773680: Client CarrierClient already connected, closing old connection.
+1733773680: New client connected from 172.18.0.1:43798 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773681: New connection from 172.18.0.1:43814 on port 1883.
+1733773681: Client SubscriberClient already connected, closing old connection.
+1733773681: New client connected from 172.18.0.1:43814 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773681: New connection from 172.18.0.1:43822 on port 1883.
+1733773681: Client CarrierClient already connected, closing old connection.
+1733773681: New client connected from 172.18.0.1:43822 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773682: New connection from 172.18.0.1:43838 on port 1883.
+1733773682: Client SubscriberClient already connected, closing old connection.
+1733773682: New client connected from 172.18.0.1:43838 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773682: New connection from 172.18.0.1:43842 on port 1883.
+1733773682: Client CarrierClient already connected, closing old connection.
+1733773682: New client connected from 172.18.0.1:43842 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773683: New connection from 172.18.0.1:43852 on port 1883.
+1733773683: Client SubscriberClient already connected, closing old connection.
+1733773683: New client connected from 172.18.0.1:43852 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773683: New connection from 172.18.0.1:43866 on port 1883.
+1733773684: Client CarrierClient already connected, closing old connection.
+1733773684: New client connected from 172.18.0.1:43866 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773684: New connection from 172.18.0.1:43868 on port 1883.
+1733773684: Client SubscriberClient already connected, closing old connection.
+1733773684: New client connected from 172.18.0.1:43868 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773685: New connection from 172.18.0.1:47332 on port 1883.
+1733773685: Client CarrierClient already connected, closing old connection.
+1733773685: New client connected from 172.18.0.1:47332 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773685: New connection from 172.18.0.1:47338 on port 1883.
+1733773685: Client SubscriberClient already connected, closing old connection.
+1733773685: New client connected from 172.18.0.1:47338 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773686: New connection from 172.18.0.1:47350 on port 1883.
+1733773686: Client CarrierClient already connected, closing old connection.
+1733773686: New client connected from 172.18.0.1:47350 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773686: New connection from 172.18.0.1:47360 on port 1883.
+1733773686: Client SubscriberClient already connected, closing old connection.
+1733773686: New client connected from 172.18.0.1:47360 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773687: New connection from 172.18.0.1:47362 on port 1883.
+1733773687: Client CarrierClient already connected, closing old connection.
+1733773687: New client connected from 172.18.0.1:47362 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773687: New connection from 172.18.0.1:47376 on port 1883.
+1733773687: Client SubscriberClient already connected, closing old connection.
+1733773687: New client connected from 172.18.0.1:47376 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773688: New connection from 172.18.0.1:47384 on port 1883.
+1733773688: Client CarrierClient already connected, closing old connection.
+1733773688: New client connected from 172.18.0.1:47384 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773688: New connection from 172.18.0.1:47388 on port 1883.
+1733773688: Client SubscriberClient already connected, closing old connection.
+1733773688: New client connected from 172.18.0.1:47388 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773689: New connection from 172.18.0.1:47402 on port 1883.
+1733773689: Client CarrierClient already connected, closing old connection.
+1733773689: New client connected from 172.18.0.1:47402 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773689: New connection from 172.18.0.1:47416 on port 1883.
+1733773689: Client SubscriberClient already connected, closing old connection.
+1733773689: New client connected from 172.18.0.1:47416 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773690: New connection from 172.18.0.1:47428 on port 1883.
+1733773690: Client CarrierClient already connected, closing old connection.
+1733773690: New client connected from 172.18.0.1:47428 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773690: New connection from 172.18.0.1:47430 on port 1883.
+1733773690: Client SubscriberClient already connected, closing old connection.
+1733773690: New client connected from 172.18.0.1:47430 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773691: New connection from 172.18.0.1:47438 on port 1883.
+1733773691: Client CarrierClient already connected, closing old connection.
+1733773691: New client connected from 172.18.0.1:47438 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773691: New connection from 172.18.0.1:47454 on port 1883.
+1733773691: Client SubscriberClient already connected, closing old connection.
+1733773691: New client connected from 172.18.0.1:47454 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773692: New connection from 172.18.0.1:47458 on port 1883.
+1733773692: Client CarrierClient already connected, closing old connection.
+1733773692: New client connected from 172.18.0.1:47458 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773692: New connection from 172.18.0.1:47464 on port 1883.
+1733773692: Client SubscriberClient already connected, closing old connection.
+1733773692: New client connected from 172.18.0.1:47464 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773693: New connection from 172.18.0.1:47466 on port 1883.
+1733773693: New connection from 172.18.0.1:47476 on port 1883.
+1733773693: Client SubscriberClient already connected, closing old connection.
+1733773693: New client connected from 172.18.0.1:47476 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773693: Client CarrierClient already connected, closing old connection.
+1733773693: New client connected from 172.18.0.1:47466 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773694: New connection from 172.18.0.1:49270 on port 1883.
+1733773694: New connection from 172.18.0.1:49278 on port 1883.
+1733773694: Client CarrierClient already connected, closing old connection.
+1733773694: New client connected from 172.18.0.1:49278 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773694: Client SubscriberClient already connected, closing old connection.
+1733773694: New client connected from 172.18.0.1:49270 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773695: New connection from 172.18.0.1:49290 on port 1883.
+1733773695: New connection from 172.18.0.1:49306 on port 1883.
+1733773695: Client SubscriberClient already connected, closing old connection.
+1733773695: New client connected from 172.18.0.1:49306 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773695: Client CarrierClient already connected, closing old connection.
+1733773695: New client connected from 172.18.0.1:49290 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773696: New connection from 172.18.0.1:49308 on port 1883.
+1733773696: Client SubscriberClient already connected, closing old connection.
+1733773696: New client connected from 172.18.0.1:49308 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773696: New connection from 172.18.0.1:49322 on port 1883.
+1733773696: Client CarrierClient already connected, closing old connection.
+1733773696: New client connected from 172.18.0.1:49322 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773697: New connection from 172.18.0.1:49328 on port 1883.
+1733773697: Client SubscriberClient already connected, closing old connection.
+1733773697: New client connected from 172.18.0.1:49328 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773697: New connection from 172.18.0.1:49332 on port 1883.
+1733773697: Client CarrierClient already connected, closing old connection.
+1733773697: New client connected from 172.18.0.1:49332 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773698: New connection from 172.18.0.1:49334 on port 1883.
+1733773698: Client SubscriberClient already connected, closing old connection.
+1733773698: New client connected from 172.18.0.1:49334 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773698: New connection from 172.18.0.1:49344 on port 1883.
+1733773698: Client CarrierClient already connected, closing old connection.
+1733773698: New client connected from 172.18.0.1:49344 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773699: New connection from 172.18.0.1:49352 on port 1883.
+1733773699: Client SubscriberClient already connected, closing old connection.
+1733773699: New client connected from 172.18.0.1:49352 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773699: New connection from 172.18.0.1:49354 on port 1883.
+1733773700: Client CarrierClient already connected, closing old connection.
+1733773700: New client connected from 172.18.0.1:49354 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773700: New connection from 172.18.0.1:49362 on port 1883.
+1733773700: Client SubscriberClient already connected, closing old connection.
+1733773700: New client connected from 172.18.0.1:49362 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773701: New connection from 172.18.0.1:49370 on port 1883.
+1733773701: Client CarrierClient already connected, closing old connection.
+1733773701: New client connected from 172.18.0.1:49370 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773701: New connection from 172.18.0.1:49386 on port 1883.
+1733773701: Client SubscriberClient already connected, closing old connection.
+1733773701: New client connected from 172.18.0.1:49386 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773702: New connection from 172.18.0.1:49392 on port 1883.
+1733773702: Client CarrierClient already connected, closing old connection.
+1733773702: New client connected from 172.18.0.1:49392 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773702: New connection from 172.18.0.1:49408 on port 1883.
+1733773702: Client SubscriberClient already connected, closing old connection.
+1733773702: New client connected from 172.18.0.1:49408 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773703: New connection from 172.18.0.1:49418 on port 1883.
+1733773703: Client CarrierClient already connected, closing old connection.
+1733773703: New client connected from 172.18.0.1:49418 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773704: New connection from 172.18.0.1:49424 on port 1883.
+1733773704: Client SubscriberClient already connected, closing old connection.
+1733773704: New client connected from 172.18.0.1:49424 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773704: New connection from 172.18.0.1:49428 on port 1883.
+1733773704: Client CarrierClient already connected, closing old connection.
+1733773704: New client connected from 172.18.0.1:49428 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773705: New connection from 172.18.0.1:51634 on port 1883.
+1733773705: Client SubscriberClient already connected, closing old connection.
+1733773705: New client connected from 172.18.0.1:51634 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773705: New connection from 172.18.0.1:51636 on port 1883.
+1733773705: Client CarrierClient already connected, closing old connection.
+1733773705: New client connected from 172.18.0.1:51636 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773706: New connection from 172.18.0.1:51652 on port 1883.
+1733773706: Client SubscriberClient already connected, closing old connection.
+1733773706: New client connected from 172.18.0.1:51652 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773706: New connection from 172.18.0.1:51666 on port 1883.
+1733773706: Client CarrierClient already connected, closing old connection.
+1733773706: New client connected from 172.18.0.1:51666 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773707: New connection from 172.18.0.1:51668 on port 1883.
+1733773707: Client SubscriberClient already connected, closing old connection.
+1733773707: New client connected from 172.18.0.1:51668 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773707: New connection from 172.18.0.1:51678 on port 1883.
+1733773707: Client CarrierClient already connected, closing old connection.
+1733773707: New client connected from 172.18.0.1:51678 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773708: New connection from 172.18.0.1:51692 on port 1883.
+1733773708: Client SubscriberClient already connected, closing old connection.
+1733773708: New client connected from 172.18.0.1:51692 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773708: New connection from 172.18.0.1:51698 on port 1883.
+1733773708: Client CarrierClient already connected, closing old connection.
+1733773708: New client connected from 172.18.0.1:51698 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773709: New connection from 172.18.0.1:51708 on port 1883.
+1733773709: Client SubscriberClient already connected, closing old connection.
+1733773709: New client connected from 172.18.0.1:51708 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773709: New connection from 172.18.0.1:51720 on port 1883.
+1733773709: Client CarrierClient already connected, closing old connection.
+1733773709: New client connected from 172.18.0.1:51720 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773710: New connection from 172.18.0.1:51732 on port 1883.
+1733773710: Client SubscriberClient already connected, closing old connection.
+1733773710: New client connected from 172.18.0.1:51732 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773710: New connection from 172.18.0.1:51746 on port 1883.
+1733773710: Client CarrierClient already connected, closing old connection.
+1733773710: New client connected from 172.18.0.1:51746 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773711: New connection from 172.18.0.1:51750 on port 1883.
+1733773711: Client SubscriberClient already connected, closing old connection.
+1733773711: New client connected from 172.18.0.1:51750 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773711: New connection from 172.18.0.1:51756 on port 1883.
+1733773711: Client CarrierClient already connected, closing old connection.
+1733773711: New client connected from 172.18.0.1:51756 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773712: New connection from 172.18.0.1:51772 on port 1883.
+1733773712: Client CarrierClient already connected, closing old connection.
+1733773712: New client connected from 172.18.0.1:51772 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773712: New connection from 172.18.0.1:51786 on port 1883.
+1733773712: Client SubscriberClient already connected, closing old connection.
+1733773712: New client connected from 172.18.0.1:51786 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773713: New connection from 172.18.0.1:51800 on port 1883.
+1733773713: Client CarrierClient already connected, closing old connection.
+1733773713: New client connected from 172.18.0.1:51800 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773713: New connection from 172.18.0.1:51802 on port 1883.
+1733773713: Client SubscriberClient already connected, closing old connection.
+1733773713: New client connected from 172.18.0.1:51802 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773714: New connection from 172.18.0.1:59882 on port 1883.
+1733773714: Client CarrierClient already connected, closing old connection.
+1733773714: New client connected from 172.18.0.1:59882 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773714: New connection from 172.18.0.1:59888 on port 1883.
+1733773714: Client SubscriberClient already connected, closing old connection.
+1733773714: New client connected from 172.18.0.1:59888 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773715: New connection from 172.18.0.1:59898 on port 1883.
+1733773715: Client CarrierClient already connected, closing old connection.
+1733773715: New client connected from 172.18.0.1:59898 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773715: New connection from 172.18.0.1:59900 on port 1883.
+1733773715: Client SubscriberClient already connected, closing old connection.
+1733773715: New client connected from 172.18.0.1:59900 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773716: New connection from 172.18.0.1:59916 on port 1883.
+1733773716: Client CarrierClient already connected, closing old connection.
+1733773716: New client connected from 172.18.0.1:59916 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773716: New connection from 172.18.0.1:59920 on port 1883.
+1733773716: Client SubscriberClient already connected, closing old connection.
+1733773716: New client connected from 172.18.0.1:59920 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733773717: New connection from 172.18.0.1:59930 on port 1883.
+1733773717: Client CarrierClient already connected, closing old connection.
+1733773717: New client connected from 172.18.0.1:59930 as CarrierClient (p2, c1, k60, u'ahmed').
+1733773717: New connection from 172.18.0.1:59938 on port 1883.
+1733773717: Client SubscriberClient already connected, closing old connection.
+1733773717: New client connected from 172.18.0.1:59938 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733796352: mosquitto version 2.0.20 starting
+1733796352: Config loaded from /mosquitto/config/mosquitto.conf.
+1733796352: Opening ipv4 listen socket on port 1883.
+1733796352: Opening ipv6 listen socket on port 1883.
+1733796352: mosquitto version 2.0.20 running
+1733796356: New connection from 172.18.0.1:59538 on port 1883.
+1733796356: New client connected from 172.18.0.1:59538 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733796371: New connection from 172.18.0.1:40780 on port 1883.
+1733796371: New client connected from 172.18.0.1:40780 as CarrierClient (p2, c1, k60, u'ahmed').
+1733796383: New connection from 172.18.0.1:57990 on port 1883.
+1733796383: New client connected from 172.18.0.1:57990 as Client1 (p2, c1, k60, u'ahmed').
+1733796402: Client Client1 closed its connection.
+1733796466: Client CarrierClient has exceeded timeout, disconnecting.
