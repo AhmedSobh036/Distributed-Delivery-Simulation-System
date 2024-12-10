@@ -155,13 +155,8 @@ def add_new_shipment(upc_id, carrier_data, token):
         }
     }
     
-    print("Please scan the QR code to add the shipment to the Carrier API no upc")
-    # qrData = qr_reader.start_scanning()
-    # time.sleep(3)
-    # print(qrData)
     qrData = f"{carrier_api_url}/shipment"
     
-    # qr data should look like this: http://localhost:5001/shipment
     response = requests.post(qrData, json=shipment_data, headers=headers)
     if response.status_code == 201:
         print(f"Shipment added to Carrier API: {response.json()}")
