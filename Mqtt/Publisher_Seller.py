@@ -154,8 +154,8 @@ def add_new_shipment(upc_id, carrier_data, token):
     }
     
     print("Please scan the QR code to add the shipment to the Carrier API")
-    # qrData = QRReader.start_scanning()
-    qrData = f"{carrier_api_url}/shipment"
+    qrData = QRReader.start_scanning()
+    # qrData = f"{carrier_api_url}/shipment"
     
     # http://localhost:5001/shipment
     response = requests.post(qrData, json=shipment_data, headers=headers)
@@ -171,8 +171,8 @@ def update_shipment_status(upc_id, state, token, location_info=None):
     payload = {"state": state, "location_info": location_info}
     
     print("Please scan the QR code to update the shipment status in the Carrier API")
-    # qrData = QRReader.start_scanning()
-    qrData = f"{carrier_api_url}/shipment/{upc_id}"
+    qrData = QRReader.start_scanning()
+    # qrData = f"{carrier_api_url}/shipment/{upc_id}"
     
     # http://localhost:5001/shipment/1
     response = requests.put(qrData, json=payload, headers=headers)
@@ -256,8 +256,8 @@ def process_order(order, carrier, topic_order, topic_qr, topic_status):
     print(f"Order {order['order_id']} status updated to 'delivered'")
 
     # Trigger the camera to take a picture for proof of delivery
-    # camera = Camera()
-    # image_data = camera.takePicture()
+    camera = Camera()
+    image_data = camera.takePicture()
     print("***SNAP***")
     print(f"Proof of delivery has been taken for order {order['order_id']}")
 
