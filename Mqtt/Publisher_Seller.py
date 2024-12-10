@@ -6,8 +6,8 @@ from datetime import datetime
 import threading
 from cryptography.hazmat.primitives import serialization
 from security.security_utils import generate_key_pair, sign_message, save_key
-# import QRReader
-# from camera import Camera
+from camera import QRReader
+from camera import camera
 from jwt_module import generate_jwt
 
 # Load configuration from config.json
@@ -256,7 +256,7 @@ def process_order(order, carrier, topic_order, topic_qr, topic_status):
     print(f"Order {order['order_id']} status updated to 'delivered'")
 
     # Trigger the camera to take a picture for proof of delivery
-    camera = Camera()
+    camera = camera()
     image_data = camera.takePicture()
     print("***SNAP***")
     print(f"Proof of delivery has been taken for order {order['order_id']}")
