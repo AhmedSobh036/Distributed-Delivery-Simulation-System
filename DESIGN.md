@@ -2,6 +2,9 @@
 
 # Design
 ![draw.io uml diagram](images/uml.drawio.png)
+
+# Design Choice
+The design of this application focuses on modularity and functionality, with each component addressing a specific responsibility. The Carrier module handles shipment data and RESTful APIs, ensuring secure and efficient operations through JWT validation. The Camera module enables capturing proof-of-delivery images with time-stamped filenames for traceability. The QRReader module integrates QR code scanning, facilitating easy identification and tracking of shipments. These modules interact loosely, maintaining separation of concerns, which enhances scalability and simplifies maintenance. We have multiple jwt_module files since we kept facing an error ```module not found``` and the only way we figured out how to fix it is to place the jwt module in the same directory of the file using it. 
 # Setup (How do you install and run)
 - First clone the repository 
 - Create a environemnt and enter it
