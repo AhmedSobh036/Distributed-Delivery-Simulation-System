@@ -22,9 +22,22 @@
 
 - the app.py for carrier is in charge of display the shipment status to the dashboard. the original information when a shipment is first stareted and the update route. the individual shipment of  a specific upcid or all of them. the first step of each route is to validate if the token is valide. if ti is it will continue if not it will return a 401
 
+## With Camera
+- Our code runs the simulation with hardcoded url just for testing. To run the application with the camera and the qrcode reader:
+- Uncomment lines:
+    - 9
+    - 10
+    - 13
+    - 173
+    - 174
+    - 259
+    - 270
+- Comment lines: 
+    - 175
+
 ## Issues
 - Docker isnt running
-- camera doesnt work. we recieve an camera module not found error
+
 
 
 
