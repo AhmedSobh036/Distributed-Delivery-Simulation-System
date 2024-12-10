@@ -1,7 +1,7 @@
 # Ahmend Anthony Minh Store
 
 # Design
-
+![draw.io uml diagram](images/uml.drawio.png)
 # Setup (How do you install and run)
 - First clone the repository 
 - Create a environemnt and enter it
