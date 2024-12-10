@@ -1299,3 +1299,16 @@
 1733773717: New connection from 172.18.0.1:59938 on port 1883.
 1733773717: Client SubscriberClient already connected, closing old connection.
 1733773717: New client connected from 172.18.0.1:59938 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733796352: mosquitto version 2.0.20 starting
+1733796352: Config loaded from /mosquitto/config/mosquitto.conf.
+1733796352: Opening ipv4 listen socket on port 1883.
+1733796352: Opening ipv6 listen socket on port 1883.
+1733796352: mosquitto version 2.0.20 running
+1733796356: New connection from 172.18.0.1:59538 on port 1883.
+1733796356: New client connected from 172.18.0.1:59538 as SubscriberClient (p2, c1, k60, u'ahmed').
+1733796371: New connection from 172.18.0.1:40780 on port 1883.
+1733796371: New client connected from 172.18.0.1:40780 as CarrierClient (p2, c1, k60, u'ahmed').
+1733796383: New connection from 172.18.0.1:57990 on port 1883.
+1733796383: New client connected from 172.18.0.1:57990 as Client1 (p2, c1, k60, u'ahmed').
+1733796402: Client Client1 closed its connection.
+1733796466: Client CarrierClient has exceeded timeout, disconnecting.
