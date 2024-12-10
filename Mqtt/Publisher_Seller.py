@@ -6,9 +6,11 @@ from datetime import datetime
 import threading
 from cryptography.hazmat.primitives import serialization
 from security.security_utils import generate_key_pair, sign_message, save_key
-from camera import QRReader
-from camera import camera
+# from camera.qr_reader_module import QRReader
+# from camera.camera import takePicture
 from jwt_module import generate_jwt
+
+# qr_reader = QRReader()
 
 # Load configuration from config.json
 with open('config.json', 'r') as config_file:
@@ -153,11 +155,13 @@ def add_new_shipment(upc_id, carrier_data, token):
         }
     }
     
-    print("Please scan the QR code to add the shipment to the Carrier API")
-    qrData = QRReader.start_scanning()
-    # qrData = f"{carrier_api_url}/shipment"
+    print("Please scan the QR code to add the shipment to the Carrier API no upc")
+    # qrData = qr_reader.start_scanning()
+    # time.sleep(3)
+    # print(qrData)
+    qrData = f"{carrier_api_url}/shipment"
     
-    # http://localhost:5001/shipment
+    # qr data should look like this: http://localhost:5001/shipment
     response = requests.post(qrData, json=shipment_data, headers=headers)
     if response.status_code == 201:
         print(f"Shipment added to Carrier API: {response.json()}")
@@ -171,10 +175,11 @@ def update_shipment_status(upc_id, state, token, location_info=None):
     payload = {"state": state, "location_info": location_info}
     
     print("Please scan the QR code to update the shipment status in the Carrier API")
-    qrData = QRReader.start_scanning()
-    # qrData = f"{carrier_api_url}/shipment/{upc_id}"
+    # qrData = qr_reader.start_scanning()
+    # print(qrData)
+    qrData = f"{carrier_api_url}/shipment/{upc_id}"
     
-    # http://localhost:5001/shipment/1
+    # qr data example: http://localhost:5001/shipment/1
     response = requests.put(qrData, json=payload, headers=headers)
     
     if response.status_code == 200:
@@ -256,8 +261,7 @@ def process_order(order, carrier, topic_order, topic_qr, topic_status):
     print(f"Order {order['order_id']} status updated to 'delivered'")
 
     # Trigger the camera to take a picture for proof of delivery
-    camera = camera()
-    image_data = camera.takePicture()
+    # image_data = takePicture()
     print("***SNAP***")
     print(f"Proof of delivery has been taken for order {order['order_id']}")
 
