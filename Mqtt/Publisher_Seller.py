@@ -196,15 +196,14 @@ def process_order(order, carrier, topic_order, topic_qr, topic_status):
     client.publish(topic=topic_order, payload=json.dumps(order_payload))
     print(f"Order {order['order_id']} sent to MQTT topic {topic_order}")
 
-    # not supposed to be hard coded
-    qrcode_info = {
+    info = {
         "UPCid": carrier["UPCid"],
         "country": carrier["country"],
         "province": carrier["province"],
         "city": carrier["city"],
         "qrcode": "QR_CODE_IMAGE_DATA"
     }
-    qrcode_payload = json.dumps(qrcode_info).encode('utf-8')
+    qrcode_payload = json.dumps(info).encode('utf-8')
     qrcode_signature = sign_message(qrcode_payload, private_key)
     qrcode_payload = json.loads(qrcode_payload)
     qrcode_payload["signature"] = qrcode_signature.hex()
@@ -256,7 +255,7 @@ def process_order(order, carrier, topic_order, topic_qr, topic_status):
 
     # Trigger the camera to take a picture for proof of delivery
     camera = Camera()
-    camera.takePicture()
+    image_data = camera.takePicture()
     print("***SNAP***")
     print(f"Proof of delivery has been taken for order {order['order_id']}")
 
@@ -267,7 +266,7 @@ def process_order(order, carrier, topic_order, topic_qr, topic_status):
         "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
         "client_id": order["client_id"],
         "door_number": carrier["address"],
-        "proof_of_delivery": "IMAGE_DATA"
+        "proof_of_delivery": image_data
     }
     proof_payload = json.dumps(proof_payload).encode('utf-8')
     proof_signature = sign_message(proof_payload, private_key)
