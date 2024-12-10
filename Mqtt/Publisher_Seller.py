@@ -7,8 +7,7 @@ import threading
 from cryptography.hazmat.primitives import serialization, hashes
 from security.security_utils import generate_key_pair, load_private_key, sign_message, save_key, verify_signature
 import QRReader
-
-# from camera import camera
+from camera import Camera
 from jwt_module import generate_jwt
 
 # Load configuration from config.json
@@ -40,22 +39,7 @@ save_key(public_key.public_bytes(
     format=serialization.PublicFormat.SubjectPublicKeyInfo
 ), "public_key.pem")
 
-# Load or generate keys
-private_key, public_key = generate_key_pair()
-save_key(private_key.private_bytes(
-    encoding=serialization.Encoding.PEM,
-    format=serialization.PrivateFormat.TraditionalOpenSSL,
-    encryption_algorithm=serialization.NoEncryption()
-), "private_key.pem")
-save_key(public_key.public_bytes(
-    encoding=serialization.Encoding.PEM,
-    format=serialization.PublicFormat.SubjectPublicKeyInfo
-), "public_key.pem")
-
 client = mqtt.Client(client_id="Client1", callback_api_version=mqtt.CallbackAPIVersion.VERSION2, userdata=None)
-# client.username_pw_set(username="ahmed", password="1221")
-
-# cam= camera.Camera
 
 def on_connect(client, userdata, flags, reason_code, properties):
     print("CONNACK received with code %s." % reason_code)
@@ -65,7 +49,7 @@ def on_connect(client, userdata, flags, reason_code, properties):
         print("could not connect, return code:", reason_code)
         client.disconnect()
         
-client.on_connect=on_connect
+client.on_connect = on_connect
 client.username_pw_set(username=username, password=password)
 client.connect(broker_hostname, port, 60)
 client.loop_start()
@@ -139,7 +123,7 @@ carriers = [
     }
 ]
 
-def add_new_order(order_data,token):
+def add_new_order(order_data, token):
     headers = {
         "Authorization": token
     }
@@ -168,11 +152,12 @@ def add_new_shipment(upc_id, carrier_data, token):
             "address": carrier_data["address"]
         }
     }
-        # use qrData to update request.put
-    # qrData= QRReader.QRReader.read_qr_code()
-        #time.sleep(5)
-
-    response = requests.post(f"{carrier_api_url}/shipment", json=shipment_data, headers=headers)
+    
+    print("Please scan the QR code to add the shipment to the Carrier API")
+    qrData = QRReader.start_scanning()
+    
+    # http://localhost:5001/shipment
+    response = requests.post(qrData, json=shipment_data, headers=headers)
     if response.status_code == 201:
         print(f"Shipment added to Carrier API: {response.json()}")
     else:
@@ -183,10 +168,12 @@ def update_shipment_status(upc_id, state, token, location_info=None):
         "Authorization": token
     }
     payload = {"state": state, "location_info": location_info}
-    # use qrData to update request.put
-    # qrData= QRReader.QRReader.read_qr_code()
-    #time.sleep(5)
-    response = requests.put(f"{carrier_api_url}/shipment/{upc_id}", json=payload, headers=headers)
+    
+    print("Please scan the QR code to update the shipment status in the Carrier API")
+    qrData = QRReader.start_scanning()
+    
+    # http://localhost:5001/shipment/1
+    response = requests.put(qrData, json=payload, headers=headers)
     
     if response.status_code == 200:
         print(f"Shipment {upc_id} updated in Carrier API: {response.json()}")
@@ -194,13 +181,13 @@ def update_shipment_status(upc_id, state, token, location_info=None):
         print(f"Failed to update shipment in Carrier API: {response.json()}")
 
 def process_order(order, carrier, topic_order, topic_qr, topic_status):
-    token =generate_jwt()
+    token = generate_jwt()
     upc_id = add_new_order(order, token)
     if not upc_id:
         print(f"Failed to add order {order['order_id']} to API; skipping.")
         return
     
-    add_new_shipment(upc_id, carrier,token)
+    add_new_shipment(upc_id, carrier, token)
 
     order_payload = json.dumps(order).encode('utf-8')
     order_signature = sign_message(order_payload, private_key)
@@ -209,7 +196,7 @@ def process_order(order, carrier, topic_order, topic_qr, topic_status):
     client.publish(topic=topic_order, payload=json.dumps(order_payload))
     print(f"Order {order['order_id']} sent to MQTT topic {topic_order}")
 
-#not supposed to be hard coded
+    # not supposed to be hard coded
     qrcode_info = {
         "UPCid": carrier["UPCid"],
         "country": carrier["country"],
@@ -266,10 +253,28 @@ def process_order(order, carrier, topic_order, topic_qr, topic_status):
     delivered_payload["signature"] = delivered_signature.hex()
     client.publish(topic=topic_status, payload=json.dumps(delivered_payload))
     print(f"Order {order['order_id']} status updated to 'delivered'")
-    # cam.takePicture()
+
+    # Trigger the camera to take a picture for proof of delivery
+    camera = Camera()
+    camera.takePicture()
     print("***SNAP***")
-    print(f"proof of delivery has been taken for order {order['order_id']}")
-    
+    print(f"Proof of delivery has been taken for order {order['order_id']}")
+
+    # Publish the proof of delivery message
+    proof_payload = {
+        "order_id": order["order_id"],
+        "status": "delivered",
+        "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+        "client_id": order["client_id"],
+        "door_number": carrier["address"],
+        "proof_of_delivery": "IMAGE_DATA"
+    }
+    proof_payload = json.dumps(proof_payload).encode('utf-8')
+    proof_signature = sign_message(proof_payload, private_key)
+    proof_payload = json.loads(proof_payload)
+    proof_payload["signature"] = proof_signature.hex()
+    client.publish(topic=topic_status, payload=json.dumps(proof_payload))
+    print(f"Proof of delivery for order {order['order_id']} published to MQTT")
 
 threads = []
 for i in range(len(orders)):
