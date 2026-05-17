@@ -1,8 +1,8 @@
-# Ahmend Anthony Minh Store
+# Ahmend Store
 
 ## Overview
 - the goal of the project was to use lecture class topics for a user/seller purchasing interaction.
-- we use Mqtt, Publisher/Subscriber for the comunication of the order.
+- I use Mqtt, Publisher/Subscriber for the comunication of the order.
 - encryption is used for keeping information hidden from attackers and api tokens for autherization
 - camera functionalities are used for scanning a qrcode for the order information and picture for proof of delivery
 
@@ -23,7 +23,7 @@
 - the app.py for carrier is in charge of display the shipment status to the dashboard. the original information when a shipment is first stareted and the update route. the individual shipment of  a specific upcid or all of them. the first step of each route is to validate if the token is valide. if ti is it will continue if not it will return a 401
 
 ## With Camera
-- Our code runs the simulation with hardcoded url just for testing. To run the application with the camera and the qrcode reader:
+- The code runs the simulation with hardcoded url just for testing. To run the application with the camera and the qrcode reader:
 - Uncomment lines:
     - 9
     - 10
